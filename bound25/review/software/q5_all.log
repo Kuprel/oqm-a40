@@ -1,0 +1,144 @@
+  0 ('d26',) min=4 cap=None excl='' dim=2 rows=2 ok  0.0s
+  1 ('d24',) min=4 cap=None excl='' dim=4 rows=4 ok  0.0s
+  2 ('d22',) min=4 cap=None excl='' dim=8 rows=8 ok  0.0s
+  3 ('d20',) min=4 cap=None excl='' dim=12 rows=12 ok  0.0s
+  4 ('d18',) min=4 cap=None excl='' dim=16 rows=19 ok  0.0s
+  5 ('d16',) min=4 cap=None excl='' dim=20 rows=26 ok  0.0s
+  6 ('d14',) min=4 cap=None excl='' dim=24 rows=29 ok  0.0s
+  7 ('d12',) min=4 cap=None excl='' dim=28 rows=38 ok  0.0s
+  8 ('d10',) min=4 cap=None excl='' dim=32 rows=48 ok  0.0s
+  9 ('d8',) min=4 cap=None excl='' dim=35 rows=55 ok  0.0s
+ 10 ('e7',) min=4 cap=None excl='' dim=18 rows=28 ok  0.0s
+ 11 ('d6',) min=4 cap=16 excl='' dim=38 rows=62 ok  0.0s
+ 12 ('e5',) min=4 cap=7 excl='' dim=20 rows=33 ok  0.0s
+ 13 ('d4',) min=4 cap=4 excl='' dim=31 rows=53 ok  0.0s
+ 14 ('d4', 'd22') min=4 cap=None excl='' dim=4 rows=4 ok  0.0s
+ 15 ('d6', 'd20') min=4 cap=None excl='' dim=6 rows=6 ok  0.0s
+ 16 ('e5', 'd20') min=4 cap=None excl='' dim=6 rows=6 ok  0.0s
+ 17 ('s1', 'd24') min=4 cap=None excl='' dim=5 rows=5 ok  0.0s
+ 18 ('d4', 'd20') min=4 cap=None excl='' dim=12 rows=12 ok  0.0s
+ 19 ('d4', 'r20') min=4 cap=None excl='' dim=87 rows=115 ok  0.2s
+ 20 ('d6', 'd18') min=4 cap=None excl='' dim=18 rows=22 ok  0.0s
+ 21 ('e5', 'd18') min=4 cap=None excl='' dim=12 rows=13 ok  0.0s
+ 22 ('s1', 'd22') min=4 cap=None excl='' dim=10 rows=10 ok  0.0s
+ 23 ('d4', 'd18') min=4 cap=None excl='' dim=24 rows=28 ok  0.0s
+ 24 ('d6', 'd16') min=4 cap=None excl='' dim=34 rows=41 ok  0.1s
+ 25 ('e5', 'd16') min=4 cap=None excl='' dim=20 rows=27 ok  0.0s
+ 26 ('e5', 'r16') min=4 cap=None excl='' dim=84 rows=133 ok  0.3s
+ 27 ('s1', 'd20') min=4 cap=None excl='' dim=18 rows=21 ok  0.0s
+ 28 ('d4', 'd16') min=4 cap=None excl='' dim=36 rows=42 ok  0.1s
+ 29 ('d4', 'r16') min=4 cap=None excl='' dim=150 rows=232 ok  0.6s
+ 30 ('d6', 'd14') min=4 cap=None excl='' dim=50 rows=71 ok  0.1s
+ 31 ('e5', 'd14') min=4 cap=None excl='' dim=28 rows=37 ok  0.0s
+ 32 ('s1', 'd18') min=4 cap=None excl='' dim=26 rows=34 ok  0.0s
+ 33 ('d4', 'd14') min=4 cap=None excl='' dim=48 rows=69 ok  0.1s
+ 34 ('d6', 'd12') min=4 cap=None excl='' dim=66 rows=99 ok  0.2s
+ 35 ('e5', 'd12') min=4 cap=None excl='' dim=36 rows=54 ok  0.1s
+ 36 ('s1', 'd16') min=4 cap=None excl='' dim=34 rows=46 ok  0.0s
+ 37 ('d4', 'd12') min=4 cap=None excl='' dim=60 rows=85 ok  0.1s
+ 38 ('d6', 'd10') min=4 cap=None excl='' dim=82 rows=128 ok  0.3s
+ 39 ('e5', 'd10') min=4 cap=None excl='' dim=44 rows=64 ok  0.1s
+ 40 ('s1', 'd14') min=4 cap=None excl='' dim=42 rows=58 ok  0.0s
+ 41 ('d4', 'd10') min=4 cap=None excl='' dim=72 rows=104 ok  0.1s
+ 42 ('d6', 'd8') min=4 cap=None excl='' dim=97 rows=147 ok  0.3s
+ 43 ('d6', 'e7') min=4 cap=None excl='' dim=50 rows=72 ok  0.1s
+ 44 ('e5', 'd8') min=4 cap=12 excl='' dim=51 rows=86 ok  0.1s
+ 45 ('s1', 'd12') min=4 cap=None excl='' dim=50 rows=80 ok  0.1s
+ 46 ('d4', 'd8') min=4 cap=None excl='' dim=83 rows=132 ok  0.2s
+ 47 ('d4', 'r8') min=4 cap=None excl='' dim=127 rows=191 ok  0.4s
+ 48 ('e5', 'e7') min=4 cap=None excl='' dim=27 rows=39 ok  0.0s
+ 49 ('d4', 'e7') min=4 cap=None excl='' dim=43 rows=74 ok  0.0s
+ 50 ('d6', 'e5') min=4 cap=None excl='' dim=58 rows=87 ok  0.1s
+ 51 ('e5', 'd6') min=4 cap=6 excl='' dim=58 rows=95 ok  0.1s
+ 52 ('s1', 'd10') min=4 cap=11 excl='' dim=58 rows=82 ok  0.1s
+ 53 ('d4', 'd6') min=4 cap=None excl='' dim=94 rows=154 ok  0.1s
+ 54 ('e5', 'e5') min=4 cap=3 excl='' dim=31 rows=53 ok  0.0s
+ 55 ('d4', 'e5') min=4 cap=None excl='' dim=49 rows=82 ok  0.1s
+ 56 ('s1', 'e7') min=4 cap=17 excl='' dim=33 rows=53 ok  0.0s
+ 57 ('s1', 'e5') min=4 cap=0 excl='' dim=37 rows=61 ok  0.0s
+ 58 ('s1', 'r16', 'd8') min=4 cap=None excl='' dim=110 rows=173 ok  0.5s
+ 59 ('s1', 'r16', 'd6') min=4 cap=None excl='' dim=224 rows=366 ok  1.6s
+ 60 ('s1', 'r16', 'e5') min=4 cap=0 excl='' dim=139 rows=236 ok  0.6s
+ 61 ('s1', 'd10', 'd10') min=4 cap=None excl='' dim=86 rows=122 ok  0.4s
+ 62 ('e5', 'r8', 'd6') min=4 cap=None excl='' dim=181 rows=306 ok  1.8s
+ 63 ('e5', 'r8', 'e5') min=4 cap=None excl='' dim=101 rows=157 ok  0.5s
+ 64 ('e5', 'd6', 'd6') min=4 cap=None excl='' dim=149 rows=243 ok  1.1s
+ 65 ('s1', 'd8', 'd8') min=4 cap=None excl='' dim=148 rows=226 ok  0.6s
+ 66 ('s1', 'r8', 'd8') min=4 cap=3 excl='' dim=226 rows=376 ok  1.1s
+ 67 ('e5', 'e5', 'd6') min=4 cap=None excl='' dim=81 rows=135 ok  0.3s
+ 68 ('s1', 'e5', 'd10') min=4 cap=None excl='' dim=80 rows=129 ok  0.1s
+ 69 ('e5', 'e5', 'e5') min=4 cap=None excl='' dim=44 rows=69 ok  0.1s
+ 70 ('s1', 'd6', 'd8') min=4 cap=5 excl='' dim=178 rows=285 ok  0.7s
+ 71 ('s1', 'e5', 'd8') min=4 cap=5 excl='' dim=95 rows=151 ok  0.2s
+ 72 ('s1', 'r8', 'e5') min=4 cap=1 excl='' dim=145 rows=250 ok  0.4s
+ 73 ('s1', 'd4', 'd8') min=4 cap=0 excl='' dim=155 rows=225 ok  0.4s
+ 74 ('s1', 'd6', 'd6') min=4 cap=2 excl='' dim=208 rows=338 ok  0.8s
+ 75 ('s1', 'e5', 'd6') min=4 cap=3 excl='' dim=109 rows=181 ok  0.3s
+ 76 ('s1', 'd4', 'd6') min=4 cap=0 excl='' dim=177 rows=295 ok  0.5s
+ 77 ('s1', 'e5', 'e5') min=4 cap=4 excl='' dim=57 rows=93 ok  0.1s
+ 78 ('s1', 'd4', 'e5') min=4 cap=0 excl='' dim=92 rows=137 ok  0.1s
+ 79 ('s1', 'e5', 'd6', 'd8') min=4 cap=None excl='' dim=208 rows=326 ok  1.9s
+ 80 ('s1', 'e5', 'e5', 'd8') min=4 cap=None excl='' dim=117 rows=188 ok  0.6s
+ 81 ('s1', 'e5', 'e5', 'd6') min=4 cap=2 excl='' dim=147 rows=244 ok  0.7s
+ 82 ('s1', 'e5', 'e5', 'e5') min=4 cap=2 excl='' dim=79 rows=129 ok  0.2s
+ 83 ('s1',) min=6 cap=None excl='no6' dim=21 rows=29 ok  0.0s
+ 84 ('w6',) min=6 cap=None excl='unpaired' dim=54 rows=80 ok  0.0s
+ 85 ('p10',) min=6 cap=None excl='' dim=149 rows=263 ok  0.8s
+ 86 ('s1', 'd4') min=6 cap=None excl='no6' dim=54 rows=74 ok  0.0s
+ 87 ('w6', 'd4') min=6 cap=None excl='avoid' dim=135 rows=238 ok  0.3s
+ 88 ('c4_2',) min=6 cap=None excl='' dim=127 rows=221 ok  0.4s
+ 89 ('c4_3',) min=6 cap=None excl='' dim=69 rows=102 ok  0.1s
+ 90 ('s1', 'r8') min=6 cap=None excl='no6' dim=93 rows=144 ok  0.1s
+ 91 ('w6', 'r8') min=6 cap=None excl='avoid' dim=215 rows=381 ok  1.0s
+ 92 ('c4_2', 'd4') min=6 cap=None excl='' dim=316 rows=595 ok  3.0s
+ 93 ('c4_3', 'd4') min=6 cap=None excl='' dim=176 rows=298 ok  0.7s
+ 94 ('c44_22',) min=6 cap=None excl='' dim=195 rows=351 ok  1.2s
+ 95 ('c44_23',) min=6 cap=None excl='' dim=63 rows=99 ok  0.1s
+ 96 ('s1', 'r12') min=6 cap=None excl='no6' dim=125 rows=208 ok  0.2s
+ 97 ('w6', 'r12') min=6 cap=None excl='avoid' dim=251 rows=339 ok  1.2s
+ 98 ('c4_2', 'r8') min=6 cap=None excl='' dim=474 rows=675 ok  7.4s
+ 99 ('c4_3', 'r8') min=6 cap=None excl='' dim=271 rows=479 ok  2.6s
+100 ('c44_22', 'd4') min=6 cap=None excl='' dim=464 rows=807 ok  11.0s
+101 ('c44_23', 'd4') min=6 cap=None excl='' dim=155 rows=272 ok  1.1s
+102 ('s1', 'r16') min=6 cap=None excl='no6' dim=135 rows=160 ok  0.3s
+103 ('w6', 'r16') min=6 cap=None excl='avoid' dim=207 rows=322 ok  1.5s
+104 ('c4_2', 'r12') min=6 cap=None excl='' dim=504 rows=635 ok  9.4s
+105 ('c4_3', 'r12') min=6 cap=None excl='' dim=303 rows=419 ok  2.7s
+106 ('c44_22', 'r8') min=6 cap=None excl='' dim=653 rows=832 ok  24.1s
+107 ('c44_23', 'r8') min=6 cap=None excl='' dim=226 rows=350 ok  2.7s
+108 ('s1', 'r20') min=6 cap=None excl='no6' dim=111 rows=170 ok  0.2s
+109 ('w6', 'r20') min=6 cap=None excl='avoid' dim=56 rows=86 ok  0.1s
+110 ('c4_2', 'r16') min=6 cap=None excl='' dim=319 rows=560 ok  6.5s
+111 ('c4_3', 'r16') min=6 cap=None excl='' dim=224 rows=381 ok  2.5s
+112 ('c44_22', 'r12') min=6 cap=None excl='' dim=603 rows=781 ok  26.0s
+113 ('c44_23', 'r12') min=6 cap=None excl='' dim=226 rows=352 ok  3.2s
+114 ('s1', 'r24') min=6 cap=None excl='no6' dim=48 rows=60 ok  0.1s
+115 ('c44_22', 'r16') min=6 cap=None excl='' dim=179 rows=306 ok  3.7s
+116 ('c44_23', 'r16') min=6 cap=None excl='' dim=110 rows=178 ok  1.0s
+117 ('s1', 'r8', 'r12', 'e5') min=6 cap=None excl='' dim=112 rows=212 ok  0.7s
+118 ('s1', 'r12', 'd6') min=6 cap=None excl='' dim=303 rows=427 ok  1.9s
+119 ('s1', 'r12', 'u12') min=6 cap=None excl='' dim=187 rows=340 ok  1.4s
+120 ('s1', 'r8', 'd6') min=6 cap=None excl='' dim=271 rows=447 ok  1.3s
+121 ('s1', 'r8', 'u12', 'e5') min=6 cap=None excl='' dim=111 rows=194 ok  0.9s
+122 ('s1', 'd4', 'u18') min=6 cap=None excl='' dim=224 rows=369 ok  1.3s
+123 ('s1', 'd4', 'u12', 'e5') min=6 cap=None excl='' dim=281 rows=466 ok  3.4s
+124 ('s1', 'd4', 'd6', 'v15') min=6 cap=None excl='' dim=41 rows=57 ok  0.1s
+125 ('s1', 'd4', 'v20') min=6 cap=None excl='' dim=23 rows=25 ok  0.0s
+126 ('s1', 'd6') min=6 cap=None excl='no6' dim=66 rows=98 ok  0.1s
+127 ('w6', 'd6') min=6 cap=None excl='' dim=167 rows=305 ok  0.6s
+128 ('c6_2',) min=6 cap=None excl='' dim=116 rows=207 ok  0.4s
+129 ('c6_3',) min=6 cap=None excl='' dim=87 rows=135 ok  0.2s
+130 ('c6_4',) min=6 cap=None excl='' dim=41 rows=64 ok  0.0s
+131 ('s1', 'u18') min=6 cap=None excl='' dim=149 rows=248 ok  0.4s
+132 ('s1', 'u24') min=6 cap=None excl='' dim=63 rows=89 ok  0.1s
+133 ('s1', 'd8') min=6 cap=None excl='' dim=64 rows=104 ok  0.1s
+134 ('s1', 'u18', 'e5') min=6 cap=None excl='' dim=109 rows=178 ok  0.4s
+135 ('s1', 'u12', 'v10') min=6 cap=None excl='' dim=108 rows=170 ok  0.4s
+136 ('s1', 'd6', 'v15') min=6 cap=None excl='' dim=68 rows=108 ok  0.2s
+137 ('s1', 'v20') min=6 cap=None excl='' dim=24 rows=36 ok  0.0s
+138 ('s1', 'v25') min=6 cap=None excl='' dim=5 rows=5 ok  0.0s
+independently verified proofs: 3614
+
+real	2m30.073s
+user	2m26.136s
+sys	0m0.886s

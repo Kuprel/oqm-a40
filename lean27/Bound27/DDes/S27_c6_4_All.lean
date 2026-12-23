@@ -1,0 +1,13 @@
+import Bound27.Design
+import Bound27.DDes.S27_c6_4_C0
+
+namespace Bound27.DDes.S27_c6_4
+open Bound27.Check Bound27.Design
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem all : shapeOK dd pp = true ∧ repsOK dd pp 0 (4 ^ dd.reps.length) = true :=
+  ⟨shape, repsOK_chunks dd pp chunks chunkSize (fun i hi => by
+    simp only [chunks] at hi
+    interval_cases i
+    exacts [chunk0]) (by decide +kernel)⟩
+end Bound27.DDes.S27_c6_4

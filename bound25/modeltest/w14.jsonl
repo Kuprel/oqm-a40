@@ -1,0 +1,32 @@
+{"plan": 97, "marks": ["w6", "r12"], "exclude": "avoid", "root": 0, "columns": 199, "slack": "41523861603"}
+{"plan": 98, "marks": ["c4_2", "r8"], "exclude": "", "root": 5, "columns": 362, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4"], "six": []}, "seconds": 232.7}
+{"plan": 130, "marks": ["c6_4"], "exclude": "", "root": 0, "columns": 39, "slack": "36238786560"}
+{"plan": 130, "marks": ["c6_4"], "exclude": "", "root": 0, "columns": 39, "slack": "36238786560"}
+{"plan": 127, "marks": ["w6", "d6"], "exclude": "", "root": 7, "columns": 139, "slack": "39460012032"}
+{"plan": 127, "marks": ["w6", "d6"], "exclude": "", "root": 7, "columns": 142, "slack": "39460012032"}
+{"done": {"blocks": ["d6"], "six": [4]}, "seconds": 127.6}
+{"plan": 73, "marks": ["s1", "d4", "d8"], "exclude": "", "root": 0, "columns": 124, "slack": "41523861603"}
+{"plan": 9, "marks": ["d8"], "exclude": "", "root": 21, "columns": 31, "slack": "35030827008"}
+{"done": {"blocks": ["d4", "d8"]}, "seconds": 55.4}
+{"plan": 5, "marks": ["d16"], "exclude": "", "root": 0, "columns": 10, "slack": "41523861603"}
+{"plan": 25, "marks": ["e5", "d16"], "exclude": "", "root": 17, "columns": 8, "slack": "41523861603"}
+{"done": {"rooted": "d14", "blocks": ["e5"]}, "seconds": 62.3}
+{"plan": 98, "marks": ["c4_2", "r8"], "exclude": "", "root": 0, "columns": 363, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4"], "six": []}, "seconds": 35.2}
+{"plan": 130, "marks": ["c6_4"], "exclude": "", "root": 0, "columns": 36, "slack": "38252052480"}
+{"plan": 130, "marks": ["c6_4"], "exclude": "", "root": 0, "columns": 36, "slack": "38252052480"}
+{"done": {"blocks": ["d6"], "six": [4]}, "seconds": 57.6}
+{"plan": 73, "marks": ["s1", "d4", "d8"], "exclude": "", "root": 0, "columns": 128, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d8"]}, "seconds": 34.6}
+{"plan": 6, "marks": ["d14"], "exclude": "", "root": 0, "columns": 21, "slack": "41523861603"}
+{"done": {"rooted": "d14", "blocks": ["e5"]}, "seconds": 28.4}
+{"plan": 97, "marks": ["w6", "r12"], "exclude": "avoid", "root": 0, "columns": 201, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4"], "six": []}, "seconds": 29.1}
+{"plan": 130, "marks": ["c6_4"], "exclude": "", "root": 0, "columns": 38, "slack": "37849399296"}
+{"plan": 130, "marks": ["c6_4"], "exclude": "", "root": 0, "columns": 38, "slack": "37849399296"}
+{"done": {"blocks": ["d6"], "six": [4]}, "seconds": 34.4}
+{"plan": 73, "marks": ["s1", "d4", "d8"], "exclude": "", "root": 0, "columns": 123, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d8"]}, "seconds": 18.9}
+{"plan": 5, "marks": ["d16"], "exclude": "", "root": 0, "columns": 18, "slack": "41523861603"}
+{"done": {"rooted": "d14", "blocks": ["e5"]}, "seconds": 9.0}

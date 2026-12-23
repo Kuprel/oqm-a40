@@ -1,0 +1,267 @@
+{"tried": ["s1"], "cap": null, "dim": 25, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1"], "cap": 0, "dim": 25, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"residual": ["s1", []]}
+{"tried": ["s1", "d4"], "cap": null, "dim": 64, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d4"], "cap": 0, "dim": 64, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"residual": ["s1", ["d4"]]}
+{"tried": ["s1", "e5"], "cap": null, "dim": 41, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "e5"], "cap": 0, "dim": 41, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"residual": ["s1", ["e5"]]}
+{"tried": ["s1", "d6"], "cap": null, "dim": 79, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d6"], "cap": 0, "dim": 79, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"residual": ["s1", ["d6"]]}
+{"tried": ["s1", "e7"], "cap": null, "dim": 37, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "e7"], "cap": 0, "dim": 37, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.2}
+{"tried": ["s1", "e7"], "cap": 1, "dim": 37, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.2}
+{"tried": ["s1", "e7"], "cap": 2, "dim": 37, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "e7"], "cap": 1, "covers": 2, "left": 276}
+{"tried": ["s1", "d8"], "cap": null, "dim": 73, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d8"], "cap": 0, "dim": 73, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.7}
+{"tried": ["s1", "d8"], "cap": 1, "dim": 73, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d8"], "cap": 0, "covers": 1, "left": 275}
+{"tried": ["s1", "d10"], "cap": null, "dim": 66, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d10"], "cap": 0, "dim": 66, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.6}
+{"tried": ["s1", "d10"], "cap": 1, "dim": 66, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d10"], "cap": 2, "dim": 66, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d10"], "cap": 3, "dim": 66, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.4}
+{"tried": ["s1", "d10"], "cap": 4, "dim": 66, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.1}
+{"tried": ["s1", "d10"], "cap": 5, "dim": 66, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d10"], "cap": 4, "covers": 7, "left": 268}
+{"tried": ["s1", "d12"], "cap": null, "dim": 58, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d12"], "cap": 0, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.6}
+{"tried": ["s1", "d12"], "cap": 1, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d12"], "cap": 2, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d12"], "cap": 3, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d12"], "cap": 4, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d12"], "cap": 5, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d12"], "cap": 6, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d12"], "cap": 7, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d12"], "cap": 8, "dim": 58, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d12"], "cap": 9, "dim": 58, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d12"], "cap": 8, "covers": 16, "left": 252}
+{"tried": ["s1", "d14"], "cap": null, "dim": 50, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d14"], "cap": 0, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "d14"], "cap": 1, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.6}
+{"tried": ["s1", "d14"], "cap": 2, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "d14"], "cap": 3, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d14"], "cap": 4, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "d14"], "cap": 5, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "d14"], "cap": 6, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "d14"], "cap": 7, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "d14"], "cap": 8, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.3}
+{"tried": ["s1", "d14"], "cap": 10, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "d14"], "cap": 11, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "d14"], "cap": 12, "dim": 50, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.3}
+{"tried": ["s1", "d14"], "cap": 15, "dim": 50, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d14"], "cap": 12, "covers": 20, "left": 232}
+{"tried": ["s1", "d16"], "cap": null, "dim": 42, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.3}
+{"plan": ["s1", "d16"], "cap": null, "covers": 13, "left": 219}
+{"tried": ["s1", "d18"], "cap": null, "dim": 34, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"plan": ["s1", "d18"], "cap": null, "covers": 8, "left": 211}
+{"tried": ["s1", "d20"], "cap": null, "dim": 26, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.2}
+{"plan": ["s1", "d20"], "cap": null, "covers": 5, "left": 206}
+{"tried": ["s1", "d22"], "cap": null, "dim": 18, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.3}
+{"plan": ["s1", "d22"], "cap": null, "covers": 3, "left": 203}
+{"tried": ["s1", "d24"], "cap": null, "dim": 10, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d24"], "cap": null, "covers": 1, "left": 202}
+{"tried": ["s1", "d26"], "cap": null, "dim": 5, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d26"], "cap": null, "covers": 1, "left": 201}
+{"tried": ["s1", "r8"], "cap": null, "dim": 111, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "r8"], "cap": 0, "dim": 111, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d4", "d4"], "cap": 0, "dim": 166, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"residual": ["s1", ["d4", "d4"]]}
+{"tried": ["s1", "d4", "e5"], "cap": null, "dim": 104, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d4", "e5"], "cap": 0, "dim": 104, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"residual": ["s1", ["d4", "e5"]]}
+{"tried": ["s1", "d4", "d6"], "cap": null, "dim": 201, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "d4", "d6"], "cap": 0, "dim": 201, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"residual": ["s1", ["d4", "d6"]]}
+{"tried": ["s1", "v10"], "cap": null, "dim": 49, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "v10"], "cap": 0, "dim": 49, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "v10"], "cap": 1, "dim": 49, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "v10"], "cap": 0, "covers": 1, "left": 197}
+{"tried": ["s1", "e5", "d6"], "cap": null, "dim": 125, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "e5", "d6"], "cap": 0, "dim": 125, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.7}
+{"tried": ["s1", "e5", "d6"], "cap": 1, "dim": 125, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"plan": ["s1", "e5", "d6"], "cap": 0, "covers": 1, "left": 196}
+{"tried": ["s1", "d4", "d8"], "cap": null, "dim": 179, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "d4", "d8"], "cap": 0, "dim": 179, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 4.3}
+{"tried": ["s1", "d4", "d8"], "cap": 1, "dim": 179, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"plan": ["s1", "d4", "d8"], "cap": 0, "covers": 1, "left": 195}
+{"tried": ["s1", "u12"], "cap": null, "dim": 150, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "u12"], "cap": 0, "dim": 150, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.6}
+{"tried": ["s1", "u12"], "cap": 1, "dim": 150, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"plan": ["s1", "u12"], "cap": 0, "covers": 1, "left": 194}
+{"tried": ["s1", "e5", "e7"], "cap": null, "dim": 57, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "e5", "e7"], "cap": 0, "dim": 57, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.1}
+{"tried": ["s1", "e5", "e7"], "cap": 1, "dim": 57, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.9}
+{"tried": ["s1", "e5", "e7"], "cap": 2, "dim": 57, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.0}
+{"tried": ["s1", "e5", "e7"], "cap": 3, "dim": 57, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.8}
+{"tried": ["s1", "e5", "e7"], "cap": 4, "dim": 57, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.7}
+{"tried": ["s1", "e5", "e7"], "cap": 5, "dim": 57, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.6}
+{"tried": ["s1", "e5", "e7"], "cap": 6, "dim": 57, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "e5", "e7"], "cap": 5, "covers": 8, "left": 186}
+{"tried": ["s1", "d6", "e7"], "cap": null, "dim": 109, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "d6", "e7"], "cap": 0, "dim": 109, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.5}
+{"tried": ["s1", "d6", "e7"], "cap": 1, "dim": 109, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.9}
+{"tried": ["s1", "d6", "e7"], "cap": 2, "dim": 109, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.7}
+{"tried": ["s1", "d6", "e7"], "cap": 3, "dim": 109, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.8}
+{"tried": ["s1", "d6", "e7"], "cap": 4, "dim": 109, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.5}
+{"tried": ["s1", "d6", "e7"], "cap": 5, "dim": 109, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d6", "e7"], "cap": 4, "covers": 6, "left": 180}
+{"tried": ["s1", "e5", "d8"], "cap": null, "dim": 111, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "e5", "d8"], "cap": 0, "dim": 111, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.5}
+{"tried": ["s1", "e5", "d8"], "cap": 1, "dim": 111, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.5}
+{"tried": ["s1", "e5", "d8"], "cap": 2, "dim": 111, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.5}
+{"tried": ["s1", "e5", "d8"], "cap": 3, "dim": 111, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "e5", "d8"], "cap": 2, "covers": 3, "left": 177}
+{"tried": ["s1", "d6", "d8"], "cap": null, "dim": 210, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.2}
+{"tried": ["s1", "d6", "d8"], "cap": 0, "dim": 210, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 5.8}
+{"tried": ["s1", "d6", "d8"], "cap": 1, "dim": 210, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 5.6}
+{"tried": ["s1", "d6", "d8"], "cap": 2, "dim": 210, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 6.4}
+{"tried": ["s1", "d6", "d8"], "cap": 3, "dim": 210, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.2}
+{"plan": ["s1", "d6", "d8"], "cap": 2, "covers": 3, "left": 174}
+{"tried": ["s1", "e7", "e7"], "cap": null, "dim": 49, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.7}
+{"plan": ["s1", "e7", "e7"], "cap": null, "covers": 21, "left": 153}
+{"tried": ["s1", "e5", "d10"], "cap": null, "dim": 96, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "e5", "d10"], "cap": 0, "dim": 96, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.5}
+{"tried": ["s1", "e5", "d10"], "cap": 1, "dim": 96, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.6}
+{"tried": ["s1", "e5", "d10"], "cap": 2, "dim": 96, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.4}
+{"tried": ["s1", "e5", "d10"], "cap": 3, "dim": 96, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.4}
+{"tried": ["s1", "e5", "d10"], "cap": 4, "dim": 96, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.3}
+{"tried": ["s1", "e5", "d10"], "cap": 5, "dim": 96, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "e5", "d10"], "cap": 4, "covers": 6, "left": 147}
+{"tried": ["s1", "e7", "d8"], "cap": null, "dim": 95, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.5}
+{"plan": ["s1", "e7", "d8"], "cap": null, "covers": 15, "left": 132}
+{"tried": ["s1", "d8", "d8"], "cap": null, "dim": 180, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "d8", "d8"], "cap": 0, "dim": 180, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 4.9}
+{"tried": ["s1", "d8", "d8"], "cap": 1, "dim": 180, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 5.0}
+{"tried": ["s1", "d8", "d8"], "cap": 2, "dim": 180, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 5.4}
+{"tried": ["s1", "d8", "d8"], "cap": 3, "dim": 180, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 5.5}
+{"tried": ["s1", "d8", "d8"], "cap": 4, "dim": 180, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 5.4}
+{"tried": ["s1", "d8", "d8"], "cap": 5, "dim": 180, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 5.3}
+{"tried": ["s1", "d8", "d8"], "cap": 6, "dim": 180, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.2}
+{"plan": ["s1", "d8", "d8"], "cap": 5, "covers": 6, "left": 126}
+{"tried": ["s1", "e7", "d10"], "cap": null, "dim": 80, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.1}
+{"plan": ["s1", "e7", "d10"], "cap": null, "covers": 9, "left": 117}
+{"tried": ["s1", "d8", "d10"], "cap": null, "dim": 149, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 3.1}
+{"plan": ["s1", "d8", "d10"], "cap": null, "covers": 7, "left": 110}
+{"tried": ["s1", "d10", "d10"], "cap": null, "dim": 118, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.3}
+{"plan": ["s1", "d10", "d10"], "cap": null, "covers": 4, "left": 106}
+{"tried": ["s1", "d10", "d12"], "cap": null, "dim": 86, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.0}
+{"plan": ["s1", "d10", "d12"], "cap": null, "covers": 3, "left": 103}
+{"tried": ["s1", "d12", "d12"], "cap": null, "dim": 54, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.2}
+{"plan": ["s1", "d12", "d12"], "cap": null, "covers": 1, "left": 102}
+{"tried": ["s1", "d12", "d14"], "cap": null, "dim": 26, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.6}
+{"plan": ["s1", "d12", "d14"], "cap": null, "covers": 1, "left": 101}
+{"tried": ["s1", "r12"], "cap": null, "dim": 151, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "r12"], "cap": 0, "dim": 151, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "d4", "d4", "d4"], "cap": 0, "dim": 411, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 1.1}
+{"residual": ["s1", ["d4", "d4", "d4"]]}
+{"tried": ["s1", "r8", "e5"], "cap": null, "dim": 169, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "r8", "e5"], "cap": 0, "dim": 169, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "d4", "d4", "e5"], "cap": 0, "dim": 254, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.3}
+{"residual": ["s1", ["d4", "d4", "e5"]]}
+{"tried": ["s1", "r8", "d6"], "cap": null, "dim": 320, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "r8", "d6"], "cap": 0, "dim": 320, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d4", "d4", "d6"], "cap": 0, "dim": 482, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 1.6}
+{"residual": ["s1", ["d4", "d4", "d6"]]}
+{"tried": ["s1", "d4", "v10"], "cap": null, "dim": 116, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d4", "v10"], "cap": 0, "dim": 116, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.5}
+{"tried": ["s1", "d4", "v10"], "cap": 1, "dim": 116, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d4", "v10"], "cap": 0, "covers": 1, "left": 97}
+{"tried": ["s1", "d4", "e7"], "cap": null, "dim": 92, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "d4", "e7"], "cap": 1, "dim": 92, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.1}
+{"tried": ["s1", "d4", "e7"], "cap": 2, "dim": 92, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.1}
+{"tried": ["s1", "d4", "e7"], "cap": 3, "dim": 92, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "d4", "e7"], "cap": 2, "covers": 2, "left": 95}
+{"tried": ["s1", "d4", "e5", "d6"], "cap": null, "dim": 295, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "d4", "e5", "d6"], "cap": 0, "dim": 295, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 17.0}
+{"tried": ["s1", "d4", "e5", "d6"], "cap": 1, "dim": 295, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.6}
+{"plan": ["s1", "d4", "e5", "d6"], "cap": 0, "covers": 1, "left": 94}
+{"tried": ["s1", "v15"], "cap": null, "dim": 47, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"tried": ["s1", "v15"], "cap": 0, "dim": 47, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "v15"], "cap": 1, "dim": 47, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "v15"], "cap": 2, "dim": 47, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "v15"], "cap": 3, "dim": 47, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"tried": ["s1", "v15"], "cap": 4, "dim": 47, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.0}
+{"plan": ["s1", "v15"], "cap": 3, "covers": 5, "left": 89}
+{"tried": ["s1", "r8", "d8"], "cap": null, "dim": 274, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "r8", "d8"], "cap": 0, "dim": 274, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 14.1}
+{"tried": ["s1", "r8", "d8"], "cap": 1, "dim": 274, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"plan": ["s1", "r8", "d8"], "cap": 0, "covers": 1, "left": 88}
+{"tried": ["s1", "d4", "u12"], "cap": null, "dim": 344, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.6}
+{"tried": ["s1", "d4", "u12"], "cap": 0, "dim": 344, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 25.8}
+{"tried": ["s1", "d4", "u12"], "cap": 1, "dim": 344, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.5}
+{"plan": ["s1", "d4", "u12"], "cap": 0, "covers": 1, "left": 87}
+{"tried": ["s1", "v10", "d6"], "cap": null, "dim": 133, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "v10", "d6"], "cap": 0, "dim": 133, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.8}
+{"tried": ["s1", "v10", "d6"], "cap": 1, "dim": 133, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.8}
+{"tried": ["s1", "v10", "d6"], "cap": 2, "dim": 133, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 3.2}
+{"tried": ["s1", "v10", "d6"], "cap": 3, "dim": 133, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"plan": ["s1", "v10", "d6"], "cap": 2, "covers": 3, "left": 84}
+{"tried": ["s1", "e5", "u12"], "cap": null, "dim": 208, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.2}
+{"tried": ["s1", "e5", "u12"], "cap": 0, "dim": 208, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 7.3}
+{"tried": ["s1", "e5", "u12"], "cap": 1, "dim": 208, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"plan": ["s1", "e5", "u12"], "cap": 0, "covers": 1, "left": 83}
+{"tried": ["s1", "u18"], "cap": null, "dim": 190, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "u18"], "cap": 0, "dim": 190, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 4.3}
+{"tried": ["s1", "u18"], "cap": 1, "dim": 190, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"plan": ["s1", "u18"], "cap": 0, "covers": 1, "left": 82}
+{"tried": ["s1", "v10", "d8"], "cap": null, "dim": 111, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "v10", "d8"], "cap": 0, "dim": 111, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.0}
+{"tried": ["s1", "v10", "d8"], "cap": 1, "dim": 111, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.0}
+{"tried": ["s1", "v10", "d8"], "cap": 2, "dim": 111, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.9}
+{"tried": ["s1", "v10", "d8"], "cap": 3, "dim": 111, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"plan": ["s1", "v10", "d8"], "cap": 2, "covers": 3, "left": 79}
+{"tried": ["s1", "e5", "d6", "d8"], "cap": null, "dim": 272, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "e5", "d6", "d8"], "cap": 0, "dim": 272, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 12.4}
+{"tried": ["s1", "e5", "d6", "d8"], "cap": 1, "dim": 272, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 12.7}
+{"tried": ["s1", "e5", "d6", "d8"], "cap": 2, "dim": 272, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.3}
+{"plan": ["s1", "e5", "d6", "d8"], "cap": 1, "covers": 2, "left": 77}
+{"tried": ["s1", "u12", "d8"], "cap": null, "dim": 305, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "u12", "d8"], "cap": 0, "dim": 305, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 16.0}
+{"tried": ["s1", "u12", "d8"], "cap": 1, "dim": 305, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 17.2}
+{"tried": ["s1", "u12", "d8"], "cap": 3, "dim": 305, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"plan": ["s1", "u12", "d8"], "cap": 1, "covers": 2, "left": 75}
+{"tried": ["s1", "v10", "d10"], "cap": null, "dim": 88, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.2}
+{"plan": ["s1", "v10", "d10"], "cap": null, "covers": 4, "left": 71}
+{"tried": ["s1", "d6", "d10"], "cap": null, "dim": 179, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "d6", "d10"], "cap": 3, "dim": 179, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 4.8}
+{"tried": ["s1", "d6", "d10"], "cap": 4, "dim": 179, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 4.9}
+{"tried": ["s1", "d6", "d10"], "cap": 8, "dim": 179, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.2}
+{"plan": ["s1", "d6", "d10"], "cap": 4, "covers": 3, "left": 68}
+{"tried": ["s1", "e5", "d12"], "cap": null, "dim": 80, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.1}
+{"plan": ["s1", "e5", "d12"], "cap": null, "covers": 6, "left": 62}
+{"tried": ["s1", "d8", "d8", "d8"], "cap": null, "dim": 238, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 16.7}
+{"plan": ["s1", "d8", "d8", "d8"], "cap": null, "covers": 1, "left": 61}
+{"tried": ["s1", "e7", "d12"], "cap": null, "dim": 64, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 1.0}
+{"plan": ["s1", "e7", "d12"], "cap": null, "covers": 2, "left": 59}
+{"tried": ["s1", "d8", "d12"], "cap": null, "dim": 117, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 2.2}
+{"plan": ["s1", "d8", "d12"], "cap": null, "covers": 1, "left": 58}
+{"tried": ["s1", "r16"], "cap": null, "dim": 171, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "r16"], "cap": 0, "dim": 171, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "d4", "d4", "d4", "d4"], "cap": 0, "dim": 943, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 46.9}
+{"residual": ["s1", ["d4", "d4", "d4", "d4"]]}
+{"tried": ["s1", "r12", "e5"], "cap": null, "dim": 209, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "r12", "e5"], "cap": 0, "dim": 209, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.2}
+{"tried": ["s1", "d4", "d4", "d4", "e5"], "cap": 0, "dim": 571, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 6.2}
+{"residual": ["s1", ["d4", "d4", "d4", "e5"]]}
+{"tried": ["s1", "r12", "d6"], "cap": null, "dim": 384, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 1.9}
+{"tried": ["s1", "r12", "d6"], "cap": 0, "dim": 384, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 1.4}
+{"tried": ["s1", "d4", "d4", "d4", "d6"], "cap": 0, "dim": 1050, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 32.0}
+{"residual": ["s1", ["d4", "d4", "d4", "d6"]]}
+{"tried": ["s1", "r8", "v10"], "cap": null, "dim": 169, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"tried": ["s1", "r8", "v10"], "cap": 0, "dim": 169, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 3.5}
+{"tried": ["s1", "r8", "v10"], "cap": 1, "dim": 169, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.1}
+{"plan": ["s1", "r8", "v10"], "cap": 0, "covers": 1, "left": 54}
+{"tried": ["s1", "r8", "e5", "d6"], "cap": null, "dim": 414, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 1.0}
+{"tried": ["s1", "r8", "e5", "d6"], "cap": 0, "dim": 414, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 34.0}
+{"tried": ["s1", "r8", "e5", "d6"], "cap": 1, "dim": 414, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 1.0}
+{"plan": ["s1", "r8", "e5", "d6"], "cap": 0, "covers": 1, "left": 53}
+{"tried": ["s1", "r12", "d8"], "cap": null, "dim": 306, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"tried": ["s1", "r12", "d8"], "cap": 0, "dim": 306, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 12.8}
+{"tried": ["s1", "r12", "d8"], "cap": 1, "dim": 306, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 0.4}
+{"plan": ["s1", "r12", "d8"], "cap": 0, "covers": 1, "left": 52}
+{"tried": ["s1", "r8", "u12"], "cap": null, "dim": 463, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 1.2}
+{"tried": ["s1", "r8", "u12"], "cap": 0, "dim": 463, "ok": false, "first_failure": [[-1, 13]], "note": ["negative minimum"], "repairs": 0, "seconds": 1.1}

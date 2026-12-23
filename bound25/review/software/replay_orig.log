@@ -1,0 +1,7 @@
+n=25  cases=761  systems=139
+Passed 3614 identities and 405990 integer coefficient comparisons.
+
+real	3m0.146s
+user	2m28.528s
+sys	0m0.870s
+exit=0

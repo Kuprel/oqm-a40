@@ -1,0 +1,20 @@
+five-qubit: A = [1, 0, 15] B = [0, 30, 18] L+ = [147, 84, 0] L- = [147, 504, 384]
+22:u:3 done t=11s
+22:p:3 done t=22s
+24:u:2 done t=50s
+24:p:2 done t=78s
+   identity_checks 22
+   ('codes', 22, 'reduced') 5
+   ('codes', 22, 'weight2') 1
+   ('codes', 24, 'reduced') 4
+   ('reduced', 'L_negative') 0
+   ('reduced', 'L_total') 212
+   ('reduced', 'L_zero') 1
+   ('weight2', 'L_negative') 0
+   ('weight2', 'L_total') 22
+   ('weight2', 'L_zero') 0
+codes with a negative L or a violated bound: 0
+
+real	1m18.073s
+user	1m17.313s
+sys	0m0.335s

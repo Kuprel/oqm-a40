@@ -1,0 +1,19 @@
+name = "Bound27"
+version = "0.1.0"
+defaultTargets = ["Bound27"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.0"
+
+# The quaternary-code library, in quaternary/.
+[[require]]
+name = "A40"
+path = "quaternary"
+
+[[lean_lib]]
+name = "Bound27"

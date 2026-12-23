@@ -1,0 +1,9 @@
+{"target": 1, "skip": "minimum weight below four", "planted": ["d24", []]}
+{"plan": 0, "marks": ["d26"], "cap": null, "layout": ["d26", []], "cosets": 4, "columns_used": 2, "rows": {"M": 1, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 1, "planted": ["d24", []], "seconds": 87.5}
+{"target": 1, "skip": "minimum weight below four", "planted": ["d24", []]}
+{"target": 1, "skip": "minimum weight below four", "planted": ["d24", []]}
+{"plan": 0, "marks": ["d26"], "cap": null, "layout": ["d26", []], "cosets": 4, "columns_used": 2, "rows": {"M": 1, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 1, "planted": ["d24", []], "seconds": 66.6}
+{"plan": 0, "marks": ["d26"], "cap": null, "layout": ["d26", []], "cosets": 4, "columns_used": 2, "rows": {"M": 1, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 1, "planted": ["d24", []], "seconds": 56.4}
+{"plan": 24, "marks": ["d6", "d16"], "cap": null, "layout": ["d6", ["d4", "d16"]], "cosets": 256, "columns_used": 19, "rows": {"M": 27, "T": 4, "V": 10, "C": 0}, "least_coefficient": "41523861603", "target": 24, "planted": ["d6", ["d4", "d16"]], "seconds": 17.3}
+{"plan": 42, "marks": ["d6", "d8"], "cap": null, "layout": ["d6", ["e5", "e7", "d8"]], "cosets": 65536, "columns_used": 46, "rows": {"M": 69, "T": 18, "V": 60, "C": 0}, "least_coefficient": "41523861603", "target": 42, "planted": ["d6", ["e5", "e7", "d8"]], "seconds": 10.6}
+{"plan": 66, "marks": ["s1", "r8", "d8"], "cap": 3, "layout": ["s1", ["d4", "d4", "d4", "d8"]], "cosets": 65536, "columns_used": 167, "rows": {"M": 160, "T": 34, "V": 181, "C": 1}, "least_coefficient": "41523861603", "target": 66, "planted": ["s1", ["d4", "d4", "d4", "d8"]], "seconds": 13.0}

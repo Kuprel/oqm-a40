@@ -1,0 +1,29 @@
+{"plan": 83, "marks": ["s1"], "exclude": "no6", "root": 0, "columns": 21, "slack": "40164655104"}
+{"plan": 84, "marks": ["w6"], "exclude": "unpaired", "root": 20, "columns": 51, "slack": "41171288064"}
+{"done": {}, "seconds": 256.0}
+{"plan": 107, "marks": ["c44_23", "r8"], "exclude": "", "root": 0, "columns": 172, "slack": "41523861603"}
+{"plan": 106, "marks": ["c44_22", "r8"], "exclude": "", "root": 0, "columns": 411, "slack": "41523861603"}
+{"plan": 13, "marks": ["d4"], "exclude": "", "root": 23, "columns": 30, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4", "d4"], "six": [2, 3]}, "seconds": 108.8}
+{"plan": 131, "marks": ["s1", "u18"], "exclude": "", "root": 0, "columns": 114, "slack": "41523861603"}
+{"plan": 11, "marks": ["d6"], "exclude": "", "root": 24, "columns": 36, "slack": "41523861603"}
+{"done": {"blocks": ["d6", "d6", "d6"]}, "seconds": 62.8}
+{"plan": 11, "marks": ["d6"], "exclude": "", "root": 0, "columns": 33, "slack": "34527510528"}
+{"plan": 127, "marks": ["w6", "d6"], "exclude": "", "root": 17, "columns": 134, "slack": "41523861603"}
+{"done": {"rooted": "d6"}, "seconds": 65.6}
+{"plan": 84, "marks": ["w6"], "exclude": "unpaired", "root": 0, "columns": 51, "slack": "40768634880"}
+{"done": {}, "seconds": 41.3}
+{"plan": 107, "marks": ["c44_23", "r8"], "exclude": "", "root": 0, "columns": 168, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4", "d4"], "six": [2, 3]}, "seconds": 35.8}
+{"plan": 131, "marks": ["s1", "u18"], "exclude": "", "root": 0, "columns": 111, "slack": "41523861603"}
+{"done": {"blocks": ["d6", "d6", "d6"]}, "seconds": 30.0}
+{"plan": 11, "marks": ["d6"], "exclude": "", "root": 0, "columns": 33, "slack": "34527510528"}
+{"done": {"rooted": "d6"}, "seconds": 30.2}
+{"plan": 84, "marks": ["w6"], "exclude": "unpaired", "root": 0, "columns": 51, "slack": "39460012032"}
+{"done": {}, "seconds": 32.6}
+{"plan": 107, "marks": ["c44_23", "r8"], "exclude": "", "root": 0, "columns": 166, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4", "d4"], "six": [2, 3]}, "seconds": 25.5}
+{"plan": 131, "marks": ["s1", "u18"], "exclude": "", "root": 0, "columns": 113, "slack": "41523861603"}
+{"done": {"blocks": ["d6", "d6", "d6"]}, "seconds": 19.1}
+{"plan": 11, "marks": ["d6"], "exclude": "", "root": 0, "columns": 34, "slack": "32614907904"}
+{"done": {"rooted": "d6"}, "seconds": 15.0}

@@ -1,0 +1,13 @@
+Tue Dec 22 05:10:12 PM PST 2026
+n=27  layouts=1090  systems=338  (62 s)
+   1024  direct
+      1  root in a lone D4
+     23  singleton root, case tree
+     42  singleton root, every block marked
+  case-tree nodes: 163 designs under 158 systems
+Passed 9464 identities and 2259264 integer coefficient comparisons.
+
+real	8m27.921s
+user	56m0.869s
+sys	0m27.687s
+Tue Dec 22 05:18:39 PM PST 2026

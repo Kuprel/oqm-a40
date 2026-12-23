@@ -1,0 +1,25 @@
+  [67s] target 0 ('none', None, ()): root=[0] blocks=[] singles=26 A4=0 A6=0 six_through_root=0 systems checked=[(('s1',), 'no6')]
+  [111s] target 0 ('none', None, ()): root=[0] blocks=[] singles=26 A4=0 A6=3 six_through_root=1 systems checked=[(('w6',), 'unpaired')]
+  [181s] target 0 ('none', None, ()): root=[0] blocks=[] singles=26 A4=0 A6=6 six_through_root=0 systems checked=[(('s1',), 'no6')]
+  [194s] target 19 ('d4', 4, ()): root=[0] blocks=['d4', 'd4', 'd4', 'd4'] singles=10 A4=12 A6=27 six_through_root=3 systems checked=[(('c4_2', 'r12'), '')]
+  [220s] target 19 ('d4', 4, ()): root=[0] blocks=['d4', 'd4', 'd4', 'd4'] singles=10 A4=12 A6=24 six_through_root=6 systems checked=[(('c4_2', 'r12'), ''), (('c44_22', 'r8'), '')]
+  [262s] target 0 ('none', None, ()): root=[0] blocks=[] singles=26 A4=0 A6=12 six_through_root=1 systems checked=[(('w6',), 'unpaired')]
+  [280s] target 19 ('d4', 4, ()): root=[0] blocks=['d4', 'd4', 'd4', 'd4'] singles=10 A4=12 A6=0 six_through_root=0 systems checked=[(('s1', 'r16'), 'no6')]
+seed=41 time=280s
+   ('layout', ('d4', 'd4', 'd4', 'd4')) 3
+   ('layout', ()) 4
+   ('meet', 'd4', 0) 24
+   ('meet', 'd4', 2) 12
+   ('pair_common', 2) 12
+   ('pair_common', 4) 6
+   ('pattern', ()) 3
+   ('pattern', (2, 2)) 4
+   ('pattern', (2,)) 4
+   ('system', ('c44_22', 'r8'), '') 1
+   ('system', ('c4_2', 'r12'), '') 2
+   ('system', ('s1', 'r16'), 'no6') 1
+   ('system', ('s1',), 'no6') 2
+   ('system', ('w6',), 'unpaired') 2
+   code 7
+   root 7
+   six_through_root 11

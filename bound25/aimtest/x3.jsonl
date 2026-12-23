@@ -1,0 +1,15 @@
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 318.6}
+{"target": 21, "skip": "minimum weight below four", "planted": ["e5", ["d18"]]}
+{"target": 21, "skip": "minimum weight below four", "planted": ["e5", ["d18"]]}
+{"target": 21, "skip": "minimum weight below four", "planted": ["e5", ["d18"]]}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 46.2}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 41.2}
+{"target": 21, "skip": "minimum weight below four", "planted": ["e5", ["d18"]]}
+{"target": 21, "skip": "minimum weight below four", "planted": ["e5", ["d18"]]}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 41.2}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 38.1}
+{"target": 21, "skip": "minimum weight below four", "planted": ["e5", ["d18"]]}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 39.8}
+{"target": 18, "skip": "minimum weight below four", "planted": ["d4", ["d20"]]}
+{"plan": 0, "marks": ["d26"], "cap": null, "layout": ["d26", []], "cosets": 4, "columns_used": 2, "rows": {"M": 1, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 18, "planted": ["d4", ["d20"]], "seconds": 53.7}
+{"target": 18, "skip": "minimum weight below four", "planted": ["d4", ["d20"]]}

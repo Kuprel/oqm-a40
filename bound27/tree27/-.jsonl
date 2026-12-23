@@ -1,0 +1,21 @@
+{"layout": [], "case": "direct", "system": {"marks": ["s1"], "minimum": 6, "exclude": []}, "dim": 24, "ok": false, "seconds": 0.0}
+{"layout": [], "case": "none", "system": {"marks": ["s1"], "minimum": 6, "exclude": ["no6"]}, "dim": 23, "ok": false, "seconds": 0.0}
+{"layout": [], "case": "none, and no weight-six word in the unmarked sites", "system": {"marks": ["s1"], "minimum": 6, "exclude": ["no6", "free6"]}, "dim": 22, "ok": true, "seconds": 0.1}
+{"layout": [], "case": "none, with a weight-six word in the unmarked sites", "system": {"marks": ["s1", "w6"], "minimum": 6, "exclude": ["no6"]}, "dim": 74, "ok": true, "seconds": 1.3}
+{"layout": [], "case": "free"}
+{"marks": ["w6"], "only": "t1.3.2", "screen": false}
+{"marks": ["w6"], "only": "t1.2.3", "screen": false}
+{"marks": ["w6"], "only": "t1.1.4", "screen": true}
+{"node": ["w6"], "depth": 0, "free": false, "dim": 60, "ok": true, "system": {"marks": ["w6"], "minimum": 6, "exclude": ["t1.1.4!"]}, "split": ["t1.1.4"], "seconds": 1.7}
+{"node": ["w6"], "depth": 0, "type": "t1.1.4", "placements": 5, "children": [["z47a3fc31f99c"]]}
+{"marks": ["z47a3fc31f99c"], "only": "t1.4.1.0", "screen": false}
+{"marks": ["z47a3fc31f99c"], "only": "t1.5.0.0", "screen": false}
+{"marks": ["z47a3fc31f99c"], "only": "t1.3.1.1", "screen": false}
+{"marks": ["z47a3fc31f99c"], "only": "t1.4.0.1", "screen": false}
+{"marks": ["z47a3fc31f99c"], "only": "t1.2.1.2", "screen": false}
+{"marks": ["z47a3fc31f99c"], "only": "t1.3.0.2", "screen": false}
+{"marks": ["z47a3fc31f99c"], "only": "t1.2.0.3", "screen": true}
+{"node": ["z47a3fc31f99c"], "depth": 1, "free": false, "dim": 167, "ok": true, "system": {"marks": ["z47a3fc31f99c"], "minimum": 6, "exclude": ["t1.2.0.3!"]}, "split": ["t1.2.0.3"], "seconds": 8.4}
+{"node": ["z47a3fc31f99c"], "depth": 1, "type": "t1.2.0.3", "placements": 16, "children": [["z8d3778174617"]]}
+{"node": ["z8d3778174617"], "depth": 2, "free": false, "dim": 291, "ok": true, "system": {"marks": ["z8d3778174617"], "minimum": 6, "exclude": []}, "split": [], "seconds": 31.8}
+{"layout": [], "complete": true, "seconds": 43.8}

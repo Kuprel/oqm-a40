@@ -1,0 +1,2 @@
+{"layout": ["d4", "d4", "d4", "d4", "d6"], "case": "none", "system": {"marks": ["s1", "r16", "d6"], "minimum": 6, "exclude": ["no6"]}, "dim": 332, "ok": true, "seconds": 10.5}
+{"layout": ["d4", "d4", "d4", "d4", "d6"], "piece": "none", "complete": true, "seconds": 10.5}

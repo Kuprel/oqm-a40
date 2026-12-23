@@ -1,0 +1,6 @@
+c4_2: dims=(1, 4, 3) cosets=256 types=15 least-weight histogram={0: 1, 2: 21, 3: 48, 4: 114, 5: 72} | project column types identical=True | admissible x=1458 tested=168 mismatching=0
+c4_3: dims=(1, 4, 2) cosets=64 types=8 least-weight histogram={0: 1, 2: 9, 3: 36, 4: 18} | project column types identical=True | admissible x=648 tested=174 mismatching=0
+c44_22: dims=(1, 4, 4, 1) cosets=256 types=25 least-weight histogram={0: 1, 2: 9, 3: 24, 4: 66, 5: 96, 6: 60} | project column types identical=True | admissible x=2916 tested=424 mismatching=0
+c6_2: dims=(1, 6, 3) cosets=256 types=15 least-weight histogram={0: 1, 2: 21, 3: 24, 4: 42, 5: 96, 6: 72} | project column types identical=True | admissible x=729 tested=109 mismatching=0
+c6_3: dims=(1, 6, 2) cosets=64 types=11 least-weight histogram={0: 1, 2: 9, 3: 18, 4: 18, 5: 18} | project column types identical=True | admissible x=648 tested=174 mismatching=0
+c6_4: dims=(1, 6, 1) cosets=16 types=5 least-weight histogram={0: 1, 2: 3, 3: 6, 4: 6} | project column types identical=True | admissible x=648 tested=222 mismatching=0

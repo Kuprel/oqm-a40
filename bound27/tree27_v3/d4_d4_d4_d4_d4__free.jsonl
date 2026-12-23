@@ -1,0 +1,3 @@
+{"layout": ["d4", "d4", "d4", "d4", "d4"], "case": "free"}
+{"node": ["w6", "r20"], "depth": 0, "free": true, "dim": 172, "ok": true, "system": {"marks": ["w6", "r20"], "minimum": 6, "exclude": ["t1.1.2.2!", "t1.1.3.1!", "t1.1.4.0!", "t1.2.2.1!", "t1.2.3.0!", "t1.3.2.0!"]}, "split": [], "seconds": 2.9}
+{"layout": ["d4", "d4", "d4", "d4", "d4"], "piece": "free", "complete": true, "seconds": 2.9}

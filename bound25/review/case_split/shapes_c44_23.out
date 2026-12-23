@@ -1,0 +1,1 @@
+c44_23: dims=(1, 4, 4, 0) cosets=64 types=8 least-weight histogram={0: 1, 2: 3, 3: 18, 4: 24, 5: 18} | project column types identical=True | admissible x=1296 tested=532 mismatching=0

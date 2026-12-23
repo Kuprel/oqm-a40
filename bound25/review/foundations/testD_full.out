@@ -1,0 +1,5 @@
+N=10 done, t=7s
+N=12 done, t=24s
+N=14 done, t=73s
+{'M_rows': 265478, 'T_rows': 265478, 'T_zero': 186118, 'control_instances': 15, 'control_instances_with_M_failure': 15, 'unsigned_T_neg': 36010, ('groups', 2): 826, ('groups', 3): 805, ('groups', 4): 769, ('instances', 10): 800, ('instances', 12): 800, ('instances', 14): 800}
+failures: 0

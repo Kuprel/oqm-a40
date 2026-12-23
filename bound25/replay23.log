@@ -1,0 +1,13 @@
+n= 1  cases=  1  systems= 1
+n= 3  cases=  1  systems= 1
+n= 5  cases=  1  systems= 1
+n= 7  cases=  1  systems= 1
+n= 9  cases=  1  systems= 1
+n=11  cases= 36  systems= 8
+n=13  cases= 60  systems= 9
+n=15  cases= 97  systems=10
+n=17  cases=153  systems=11
+n=19  cases=235  systems=23
+n=21  cases=354  systems=27
+n=23  cases=524  systems=58
+Passed 1464 cases, 151 systems, 3056 identities and 97108 integer coefficient comparisons.

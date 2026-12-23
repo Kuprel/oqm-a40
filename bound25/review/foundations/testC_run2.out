@@ -1,0 +1,12 @@
+12:p:200: tried 301, used 200, t=6s
+12:s:100: tried 316, used 100, t=10s
+14:p:200: tried 287, used 200, t=24s
+14:s:100: tried 290, used 100, t=35s
+16:p:120: tried 160, used 120, t=82s
+16:s:60: tried 156, used 60, t=106s
+{'L_checked': 10680, 'applies_checked': 780, 'applies_ok': 780, 'case_checked': 780, 'case_listed': 780, 'columns': 7954, 'control_detected': 150, 'control_tried': 150, 'cosets': 2572668, 'least4_cosets': 4368, 'r8_used': 22, 'rows_checked': 83200, 'systems': 780, ('markedblock', 'd10'): 3, ('markedblock', 'd4'): 155, ('markedblock', 'd6'): 92, ('markedblock', 'd8'): 23, ('markedblock', 'e5'): 71, ('markedblock', 'e7'): 42, ('markedblock', 'r8'): 22, ('marks', 0, False): 153, ('marks', 0, True): 271, ('marks', 1, False): 232, ('marks', 1, True): 73, ('marks', 2, False): 47, ('marks', 2, True): 3, ('marks', 3, False): 1, ('rootblock', 'd10'): 13, ('rootblock', 'd12'): 53, ('rootblock', 'd14'): 46, ('rootblock', 'd16'): 24, ('rootblock', 'd4'): 120, ('rootblock', 'd6'): 171, ('rootblock', 'd8'): 67, ('rootblock', 'e5'): 78, ('rootblock', 'e7'): 128, ('rootblock', 's1'): 80, ('unmarkedblock', 'd10'): 6, ('unmarkedblock', 'd4'): 97, ('unmarkedblock', 'd6'): 114, ('unmarkedblock', 'd8'): 30, ('unmarkedblock', 'e5'): 84, ('unmarkedblock', 'e7'): 51}
+PROBLEMS: 0
+
+real	1m46.335s
+user	1m44.675s
+sys	0m0.767s

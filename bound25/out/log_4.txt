@@ -1,0 +1,12 @@
+4 ('d18',) 4 None  dim 16 failed [] 0.3
+16 ('e5', 'd20') 4 None  dim 6 failed [] 0.1
+28 ('d4', 'd16') 4 None  dim 36 failed [] 0.7
+40 ('s1', 'd14') 4 None  dim 42 failed [] 0.3
+52 ('s1', 'd10') 4 11  dim 58 failed [] 0.6
+64 ('e5', 'd6', 'd6') 4 None  dim 149 failed [] 6.6
+76 ('s1', 'd4', 'd6') 4 0  dim 177 failed [] 2.4
+88 ('c4_2',) 6 None  dim 127 failed [] 1.3
+100 ('c44_22', 'd4') 6 None  dim 464 failed [] 49.4
+112 ('c44_22', 'r12') 6 None  dim 603 failed [] 74.9
+124 ('s1', 'd4', 'd6', 'v15') 6 None  dim 41 failed [] 0.6
+136 ('s1', 'd6', 'v15') 6 None  dim 68 failed [] 1.9

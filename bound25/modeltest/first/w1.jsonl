@@ -1,0 +1,7 @@
+{"plan": 85, "marks": ["p10"], "exclude": "", "root": 0, "columns": 128, "slack": "38252052480"}
+{"plan": 85, "marks": ["p10"], "exclude": "", "root": 0, "columns": 126, "slack": "38252052480"}
+{"plan": 85, "marks": ["p10"], "exclude": "", "root": 0, "columns": 128, "slack": "38252052480"}
+{"plan": 85, "marks": ["p10"], "exclude": "", "root": 1, "columns": 124, "slack": "39057358848"}
+{"plan": 85, "marks": ["p10"], "exclude": "", "root": 1, "columns": 124, "slack": "39057358848"}
+{"done": {"six": []}, "seconds": 344.5}
+{"plan": 106, "marks": ["c44_22", "r8"], "exclude": "", "root": 0, "columns": 452, "slack": "41523861603"}

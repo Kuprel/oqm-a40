@@ -1,0 +1,2 @@
+{"layout": ["e5", "d6", "d6", "d8"], "case": "direct", "system": {"marks": ["s1", "e5", "u12", "d8"], "minimum": 6, "exclude": []}, "dim": 224, "ok": true, "seconds": 16.1}
+{"layout": ["e5", "d6", "d6", "d8"], "complete": true, "seconds": 16.1}

@@ -1,0 +1,7 @@
+{"layout": ["d4", "d4", "d4", "d4", "d4", "e7"], "case": "direct", "system": {"marks": ["s1", "r20", "e7"], "minimum": 6, "exclude": []}, "dim": 38, "ok": false, "seconds": 0.3}
+{"layout": ["d4", "d4", "d4", "d4", "d4", "e7"], "case": "none", "system": {"marks": ["s1", "r20", "e7"], "minimum": 6, "exclude": ["no6"]}, "dim": 36, "ok": true, "seconds": 0.8}
+{"layout": ["d4", "d4", "d4", "d4", "d4", "e7"], "case": "c44_23"}
+{"node": ["c44_23", "r12", "e7"], "depth": 0, "free": false, "dim": 74, "ok": true, "system": {"marks": ["c44_23", "r12", "e7"], "minimum": 6, "exclude": []}, "split": [], "seconds": 15.4}
+{"layout": ["d4", "d4", "d4", "d4", "d4", "e7"], "case": "c47_23"}
+{"node": ["c47_23", "r16"], "depth": 0, "free": false, "dim": 28, "ok": true, "system": {"marks": ["c47_23", "r16"], "minimum": 6, "exclude": []}, "split": [], "seconds": 1.4}
+{"layout": ["d4", "d4", "d4", "d4", "d4", "e7"], "complete": true, "seconds": 17.9}

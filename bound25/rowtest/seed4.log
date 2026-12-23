@@ -1,0 +1,6 @@
+recipe {'blocks': ['d4', 'd4'], 'six': (2, 3)}
+{"plan": 101, "marks": ["c44_23", "d4"], "exclude": "", "cosets": 262144, "columns_used": 122, "rows": {"M": 112, "T": 59, "V": 101, "C": 0}, "least_coefficient": "41523861603", "endpoint": ["51942260736", "43889197056"]}
+recipe {'rooted': 'd6'}
+{"plan": 11, "marks": ["d6"], "exclude": "", "cosets": 4194304, "columns_used": 34, "rows": {"M": 28, "T": 8, "V": 25, "C": 1}, "least_coefficient": "33218887680", "endpoint": ["33218887680", "49928994816"]}
+recipe {'rooted': 'd4'}
+{"plan": 13, "marks": ["d4"], "exclude": "", "cosets": 16777216, "columns_used": 28, "rows": {"M": 23, "T": 6, "V": 23, "C": 1}, "least_coefficient": "34930163712", "endpoint": ["34930163712", "47915728896"]}

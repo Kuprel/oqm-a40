@@ -1,0 +1,21 @@
+base: 3 modules, 1 at a time
+base: 0 failed
+systems: 656 modules, 6 at a time
+systems: 0 failed
+entries: 642 modules, 4 at a time
+entries: 0 failed
+shapes: 45 modules, 3 at a time
+shapes: 0 failed
+chunks: 272 modules, 3 at a time
+chunks: 0 failed
+designsAll: 45 modules, 3 at a time
+designsAll: 0 failed
+trees: 7 modules, 3 at a time
+trees: 0 failed
+checks: 31 modules, 3 at a time
+checks: 0 failed
+plans: 10 modules, 2 at a time
+plans: 0 failed
+final: 1 modules, 1 at a time
+final: 0 failed
+all built

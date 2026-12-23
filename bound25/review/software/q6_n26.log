@@ -1,0 +1,87 @@
+   [('s1',) 'no6'] code 1: hypothesis met (weight-6 words through root: 0); occurring column types 20/21; all kept; 17 M rows = 0, 4 T rows >= 0, 26 identities reproduce L, min L = 40667971584
+   [('s1',) 'no6'] code 2: hypothesis not met (w2=0, weight-4 words=0 vs planted 0, forbidden weight-6 root words=3); skipped
+   [('s1',) 'no6'] code 3: hypothesis not met (w2=0, weight-4 words=0 vs planted 0, forbidden weight-6 root words=3); skipped
+   [('s1',) 'no6'] code 4: hypothesis met (weight-6 words through root: 0); occurring column types 21/21; all kept; 17 M rows = 0, 4 T rows >= 0, 26 identities reproduce L, min L = 39359348736
+   [('s1',) 'no6'] code 5: hypothesis not met (w2=0, weight-4 words=0 vs planted 0, forbidden weight-6 root words=3); skipped
+   [('s1',) 'no6'] code 6: hypothesis not met (w2=0, weight-4 words=0 vs planted 0, forbidden weight-6 root words=3); skipped
+   [('s1',) 'no6'] code 7: hypothesis met (weight-6 words through root: 0); occurring column types 21/21; all kept; 17 M rows = 0, 4 T rows >= 0, 26 identities reproduce L, min L = 38654705664
+system 83 ('s1',) 'no6': 3 codes checked  (13s)
+   [('w6',) 'unpaired'] code 1: hypothesis met (weight-6 words through root: 3); occurring column types 51/54; all kept; 42 M rows = 0, 9 T rows >= 0, 26 identities reproduce L, min L = 40265318400
+   [('w6',) 'unpaired'] code 2: hypothesis met (weight-6 words through root: 3); occurring column types 51/54; all kept; 42 M rows = 0, 9 T rows >= 0, 26 identities reproduce L, min L = 38654705664
+   [('w6',) 'unpaired'] code 3: hypothesis met (weight-6 words through root: 3); occurring column types 50/54; all kept; 42 M rows = 0, 9 T rows >= 0, 26 identities reproduce L, min L = 40265318400
+system 84 ('w6',) 'unpaired': 3 codes checked  (19s)
+   [('s1', 'd4') 'no6'] code 1: hypothesis met (weight-6 words through root: 0); occurring column types 49/54; all kept; 44 M rows = 0, 8 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('s1', 'd4') 'no6'] code 2: hypothesis not met (w2=0, weight-4 words=3 vs planted 3, forbidden weight-6 root words=3); skipped
+   [('s1', 'd4') 'no6'] code 3: hypothesis met (weight-6 words through root: 0); occurring column types 50/54; all kept; 44 M rows = 0, 8 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('s1', 'd4') 'no6'] code 4: hypothesis not met (w2=0, weight-4 words=3 vs planted 3, forbidden weight-6 root words=3); skipped
+   [('s1', 'd4') 'no6'] code 5: hypothesis met (weight-6 words through root: 0); occurring column types 50/54; all kept; 44 M rows = 0, 8 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 86 ('s1', 'd4') 'no6': 3 codes checked  (32s)
+   [('w6', 'd4') 'avoid'] code 1: hypothesis met (weight-6 words through root: 3); occurring column types 116/135; all kept; 102 M rows = 0, 47 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('w6', 'd4') 'avoid'] code 2: hypothesis met (weight-6 words through root: 6); occurring column types 120/135; all kept; 102 M rows = 0, 47 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('w6', 'd4') 'avoid'] code 3: hypothesis met (weight-6 words through root: 3); occurring column types 118/135; all kept; 102 M rows = 0, 47 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 87 ('w6', 'd4') 'avoid': 3 codes checked  (40s)
+   [('s1', 'r8') 'no6'] code 1: hypothesis not met (w2=0, weight-4 words=6 vs planted 6, forbidden weight-6 root words=3); skipped
+   [('s1', 'r8') 'no6'] code 2: hypothesis met (weight-6 words through root: 0); occurring column types 84/93; all kept; 72 M rows = 0, 25 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('s1', 'r8') 'no6'] code 3: hypothesis met (weight-6 words through root: 0); occurring column types 83/93; all kept; 72 M rows = 0, 25 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('s1', 'r8') 'no6'] code 4: hypothesis met (weight-6 words through root: 0); occurring column types 83/93; all kept; 72 M rows = 0, 25 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 90 ('s1', 'r8') 'no6': 3 codes checked  (53s)
+   [('w6', 'r8') 'avoid'] code 1: hypothesis met (weight-6 words through root: 9); occurring column types 178/215; all kept; 156 M rows = 0, 74 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('w6', 'r8') 'avoid'] code 2: hypothesis met (weight-6 words through root: 9); occurring column types 181/215; all kept; 156 M rows = 0, 74 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('w6', 'r8') 'avoid'] code 3: hypothesis met (weight-6 words through root: 3); occurring column types 173/215; all kept; 156 M rows = 0, 74 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 91 ('w6', 'r8') 'avoid': 3 codes checked  (62s)
+   [('s1', 'd6') 'no6'] code 1: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=6); skipped
+   [('s1', 'd6') 'no6'] code 2: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=6); skipped
+   [('s1', 'd6') 'no6'] code 3: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=3); skipped
+   [('s1', 'd6') 'no6'] code 4: hypothesis met (weight-6 words through root: 0); occurring column types 61/66; all kept; 53 M rows = 0, 13 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('s1', 'd6') 'no6'] code 5: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=12); skipped
+   [('s1', 'd6') 'no6'] code 6: hypothesis not met (w2=0, weight-4 words=12 vs planted 9, forbidden weight-6 root words=15); skipped
+   [('s1', 'd6') 'no6'] code 7: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=3); skipped
+   [('s1', 'd6') 'no6'] code 8: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=3); skipped
+   [('s1', 'd6') 'no6'] code 9: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=9); skipped
+   [('s1', 'd6') 'no6'] code 10: hypothesis met (weight-6 words through root: 0); occurring column types 61/66; all kept; 53 M rows = 0, 13 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('s1', 'd6') 'no6'] code 11: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=6); skipped
+   [('s1', 'd6') 'no6'] code 12: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=3); skipped
+system 126 ('s1', 'd6') 'no6': 2 codes checked  (91s)
+   [('p10',) ''] code 1: hypothesis met (weight-6 words through root: 6); occurring column types 126/149; all kept; 96 M rows = 0, 50 T rows >= 0, 26 identities reproduce L, min L = 37849399296
+   [('p10',) ''] code 2: hypothesis met (weight-6 words through root: 9); occurring column types 125/149; all kept; 96 M rows = 0, 50 T rows >= 0, 26 identities reproduce L, min L = 37044092928
+   [('p10',) ''] code 3: hypothesis met (weight-6 words through root: 6); occurring column types 128/149; all kept; 96 M rows = 0, 50 T rows >= 0, 26 identities reproduce L, min L = 40567308288
+system 85 ('p10',) '': 3 codes checked  (111s)
+   [('c4_2',) ''] code 1: hypothesis met (weight-6 words through root: 6); occurring column types 105/127; all kept; 95 M rows = 0, 43 T rows >= 0, 26 identities reproduce L, min L = 41473277952
+   [('c4_2',) ''] code 2: hypothesis met (weight-6 words through root: 6); occurring column types 107/127; all kept; 95 M rows = 0, 43 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c4_2',) ''] code 3: hypothesis met (weight-6 words through root: 6); occurring column types 107/127; all kept; 95 M rows = 0, 43 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 88 ('c4_2',) '': 3 codes checked  (118s)
+   [('c4_3',) ''] code 1: hypothesis met (weight-6 words through root: 15); occurring column types 64/69; all kept; 53 M rows = 0, 19 T rows >= 0, 26 identities reproduce L, min L = 40667971584
+   [('c4_3',) ''] code 2: hypothesis met (weight-6 words through root: 12); occurring column types 61/69; all kept; 53 M rows = 0, 19 T rows >= 0, 26 identities reproduce L, min L = 38654705664
+   [('c4_3',) ''] code 3: hypothesis met (weight-6 words through root: 12); occurring column types 62/69; all kept; 53 M rows = 0, 19 T rows >= 0, 26 identities reproduce L, min L = 39862665216
+system 89 ('c4_3',) '': 3 codes checked  (124s)
+   [('c44_22',) ''] code 1: hypothesis met (weight-6 words through root: 12); occurring column types 162/195; all kept; 136 M rows = 0, 75 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c44_22',) ''] code 2: hypothesis met (weight-6 words through root: 15); occurring column types 160/195; all kept; 136 M rows = 0, 75 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c44_22',) ''] code 3: hypothesis met (weight-6 words through root: 12); occurring column types 157/195; all kept; 136 M rows = 0, 75 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 94 ('c44_22',) '': 3 codes checked  (150s)
+   [('c44_23',) ''] code 1: hypothesis met (weight-6 words through root: 24); occurring column types 55/63; all kept; 48 M rows = 0, 17 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c44_23',) ''] code 2: hypothesis met (weight-6 words through root: 24); occurring column types 55/63; all kept; 48 M rows = 0, 17 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c44_23',) ''] code 3: hypothesis met (weight-6 words through root: 24); occurring column types 55/63; all kept; 48 M rows = 0, 17 T rows >= 0, 26 identities reproduce L, min L = 41473277952
+system 95 ('c44_23',) '': 3 codes checked  (162s)
+   [('w6', 'd6') ''] code 1: hypothesis met (weight-6 words through root: 6); occurring column types 139/167; all kept; 120 M rows = 0, 61 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('w6', 'd6') ''] code 2: hypothesis not met (w2=0, weight-4 words=12 vs planted 9, forbidden weight-6 root words=0); skipped
+   [('w6', 'd6') ''] code 3: hypothesis met (weight-6 words through root: 12); occurring column types 137/167; all kept; 120 M rows = 0, 61 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('w6', 'd6') ''] code 4: hypothesis met (weight-6 words through root: 9); occurring column types 137/167; all kept; 120 M rows = 0, 61 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 127 ('w6', 'd6') '': 3 codes checked  (178s)
+   [('c6_2',) ''] code 1: hypothesis met (weight-6 words through root: 9); occurring column types 96/116; all kept; 85 M rows = 0, 41 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c6_2',) ''] code 2: hypothesis met (weight-6 words through root: 9); occurring column types 97/116; all kept; 85 M rows = 0, 41 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c6_2',) ''] code 3: hypothesis met (weight-6 words through root: 12); occurring column types 95/116; all kept; 85 M rows = 0, 41 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 128 ('c6_2',) '': 3 codes checked  (201s)
+   [('c6_3',) ''] code 1: hypothesis met (weight-6 words through root: 18); occurring column types 75/87; all kept; 66 M rows = 0, 28 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c6_3',) ''] code 2: hypothesis met (weight-6 words through root: 12); occurring column types 75/87; all kept; 66 M rows = 0, 28 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+   [('c6_3',) ''] code 3: hypothesis met (weight-6 words through root: 15); occurring column types 75/87; all kept; 66 M rows = 0, 28 T rows >= 0, 26 identities reproduce L, min L = 41523861603
+system 129 ('c6_3',) '': 3 codes checked  (219s)
+   [('c6_4',) ''] code 1: hypothesis not met (w2=0, weight-4 words=15 vs planted 9, forbidden weight-6 root words=0); skipped
+   [('c6_4',) ''] code 2: hypothesis met (weight-6 words through root: 36); occurring column types 36/41; all kept; 31 M rows = 0, 13 T rows >= 0, 26 identities reproduce L, min L = 39460012032
+   [('c6_4',) ''] code 3: hypothesis met (weight-6 words through root: 36); occurring column types 37/41; all kept; 31 M rows = 0, 13 T rows >= 0, 26 identities reproduce L, min L = 39057358848
+   [('c6_4',) ''] code 4: hypothesis not met (w2=0, weight-4 words=12 vs planted 9, forbidden weight-6 root words=0); skipped
+   [('c6_4',) ''] code 5: hypothesis not met (w2=0, weight-4 words=12 vs planted 9, forbidden weight-6 root words=0); skipped
+   [('c6_4',) ''] code 6: hypothesis met (weight-6 words through root: 42); occurring column types 38/41; all kept; 31 M rows = 0, 13 T rows >= 0, 26 identities reproduce L, min L = 38252052480
+system 130 ('c6_4',) '': 3 codes checked  (238s)
+   [('s1', 'r12') 'no6'] code 1: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=6); skipped
+   [('s1', 'r12') 'no6'] code 2: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=6); skipped
+   [('s1', 'r12') 'no6'] code 3: hypothesis not met (w2=0, weight-4 words=9 vs planted 9, forbidden weight-6 root words=3); skipped

@@ -1,0 +1,4 @@
+{"plan": 104, "marks": ["c4_2", "r12"], "exclude": "", "root": 0, "columns": 359, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4", "d4"], "six": []}}
+{"plan": 103, "marks": ["w6", "r16"], "exclude": "avoid", "root": 0, "columns": 163, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4", "d4"], "six": []}}

@@ -1,0 +1,58 @@
+five-qubit: A = [1, 0, 15] B = [0, 30, 18] L+ = [147, 84, 0] L- = [147, 504, 384]
+2:u:5 done t=0s
+4:u:20 done t=0s
+6:u:100 done t=0s
+8:u:300 done t=2s
+10:u:500 done t=4s
+10:p:200 done t=5s
+12:u:500 done t=10s
+12:s:300 done t=14s
+12:p:300 done t=16s
+14:u:300 done t=24s
+14:s:300 done t=31s
+14:p:300 done t=38s
+16:u:150 done t=49s
+16:s:200 done t=64s
+16:p:200 done t=77s
+18:s:60 done t=93s
+18:p:60 done t=108s
+20:s:20 done t=125s
+20:p:20 done t=145s
+   identity_checks 7672
+   ('codes', 10, 'reduced') 519
+   ('codes', 10, 'weight2') 181
+   ('codes', 12, 'factor68') 71
+   ('codes', 12, 'reduced') 782
+   ('codes', 12, 'weight2') 247
+   ('codes', 14, 'factor68') 98
+   ('codes', 14, 'reduced') 629
+   ('codes', 14, 'weight2') 173
+   ('codes', 16, 'factor68') 56
+   ('codes', 16, 'reduced') 379
+   ('codes', 16, 'weight2') 115
+   ('codes', 18, 'factor68') 27
+   ('codes', 18, 'reduced') 73
+   ('codes', 18, 'weight2') 20
+   ('codes', 2, 'weight2') 5
+   ('codes', 20, 'factor68') 6
+   ('codes', 20, 'reduced') 27
+   ('codes', 20, 'weight2') 7
+   ('codes', 4, 'weight2') 20
+   ('codes', 6, 'reduced') 58
+   ('codes', 6, 'weight2') 42
+   ('codes', 8, 'reduced') 163
+   ('codes', 8, 'weight2') 137
+   ('factor68', 'L_negative') 0
+   ('factor68', 'L_total') 3726
+   ('factor68', 'L_zero') 133
+   ('reduced', 'L_negative') 0
+   ('reduced', 'L_total') 32956
+   ('reduced', 'L_zero') 59
+   ('weight2', 'L_negative') 0
+   ('weight2', 'L_total') 10974
+   ('weight2', 'L_zero') 1908
+codes with a negative L or a violated bound: 0
+
+real	2m24.707s
+user	2m23.262s
+sys	0m0.423s

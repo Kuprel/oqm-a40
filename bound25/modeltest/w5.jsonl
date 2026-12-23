@@ -1,0 +1,25 @@
+{"plan": 92, "marks": ["c4_2", "d4"], "exclude": "", "root": 0, "columns": 254, "slack": "41523861603"}
+{"plan": 91, "marks": ["w6", "r8"], "exclude": "avoid", "root": 22, "columns": 178, "slack": "41523861603"}
+{"done": {"blocks": ["d4"], "six": [2]}, "seconds": 238.3}
+{"plan": 112, "marks": ["c44_22", "r12"], "exclude": "", "root": 0, "columns": 364, "slack": "41523861603"}
+{"plan": 13, "marks": ["d4"], "exclude": "", "root": 6, "columns": 30, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4", "d4", "d4"], "six": [2, 2]}, "seconds": 88.3}
+{"skip": "self-dual factor", "recipe": {"blocks": ["d6", "e5", "e5", "e5"]}}
+{"plan": 10, "marks": ["e7"], "exclude": "", "root": 0, "columns": 17, "slack": "41523861603"}
+{"plan": 56, "marks": ["s1", "e7"], "exclude": "", "root": 7, "columns": 31, "slack": "41523861603"}
+{"done": {"rooted": "e7", "blocks": ["e5"]}, "seconds": 66.5}
+{"plan": 88, "marks": ["c4_2"], "exclude": "", "root": 0, "columns": 111, "slack": "41473277952"}
+{"done": {"blocks": ["d4"], "six": [2]}, "seconds": 35.5}
+{"plan": 112, "marks": ["c44_22", "r12"], "exclude": "", "root": 0, "columns": 375, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4", "d4", "d4"], "six": [2, 2]}, "seconds": 46.0}
+{"plan": 53, "marks": ["d4", "d6"], "exclude": "", "root": 0, "columns": 54, "slack": "41523861603"}
+{"done": {"blocks": ["d6", "e5", "e5", "e5"]}, "seconds": 38.4}
+{"plan": 10, "marks": ["e7"], "exclude": "", "root": 0, "columns": 17, "slack": "41523861603"}
+{"done": {"rooted": "e7", "blocks": ["e5"]}, "seconds": 32.3}
+{"plan": 88, "marks": ["c4_2"], "exclude": "", "root": 0, "columns": 109, "slack": "41523861603"}
+{"done": {"blocks": ["d4"], "six": [2]}, "seconds": 39.8}
+{"plan": 112, "marks": ["c44_22", "r12"], "exclude": "", "root": 0, "columns": 372, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4", "d4", "d4", "d4"], "six": [2, 2]}, "seconds": 34.1}
+{"plan": 136, "marks": ["s1", "d6", "v15"], "exclude": "", "root": 0, "columns": 49, "slack": "41523861603"}
+{"done": {"blocks": ["d6", "e5", "e5", "e5"]}, "seconds": 31.7}
+{"skip": "self-dual factor", "recipe": {"rooted": "e7", "blocks": ["e5"]}}

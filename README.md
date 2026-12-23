@@ -12,19 +12,27 @@ s\,\mathrm{tr}(A\sigma)>3\,\mathrm{tr}\,\sigma.
 
 The input itself attains equality. The [five-qubit threshold question](https://openquantumproblems.com/p/A40) motivates this one-output test. See also [Rall on signed enumerators](https://arxiv.org/abs/1702.06990) and [Kalra and Prakash on linear codes](https://arxiv.org/abs/2501.10163).
 
-## An interval bound for one-output $M_3$ codes
+## An interval bound for one-output $M_3$ codes, through 27 inputs
 
-The [computer-assisted proof through 23 inputs](research/README.md) covers
-every invariant codespace of a one-output $M_3$ code in this range. For
-identical T-axis inputs with $7t^2\le 1$, each absolute logical Bloch
-coordinate is at most $|t|$. This rules out a higher threshold for iterations
-of these projections on identical T-axis copies. The unrestricted Clifford
-search below has a different scope.
+For every one-output $M_3$ code with at most 27 inputs, every invariant
+codespace and identical T-axis inputs with $7t^2\le 1$, each absolute logical
+Bloch coordinate is at most $|t|$. This rules out a higher threshold for
+iterations of these projections on identical T-axis copies. The unrestricted
+Clifford search below has a different scope.
 
-Run `./research/verify.sh` to replay the integer certificates, test the local
-code calculations and check the [interval argument in Lean](research/Interval.lean).
-The component classification and its connection to the certificates are
-written proofs.
+| Inputs | Write-up | Certificates, replayed exactly |
+| ---: | --- | --- |
+| up to 23 | [research/README.md](research/README.md) | 151 systems, `./research/verify.sh` |
+| 25 | [bound25/README.md](bound25/README.md) | 139 systems |
+| 27 | [bound27/README.md](bound27/README.md) | 338 systems, with case trees |
+
+[lean27](lean27/README.md) proves in Lean, with only the three standard
+axioms, that every Hermitian self-dual code over $\mathbb F_4$ of length at
+most 28 satisfies $|B(t)|\le 3A(t)$ for $7t^2\le1$, with any site as root. This
+covers all three sizes: the component classification, the linear systems,
+their certificates and the case trees are all inside the Lean proof. The
+reduction from the qubit statement to self-dual codes (Section 1 of the
+[23-input write-up](research/README.md)) is a written proof.
 
 ## Two restrictions on linear codes
 
@@ -35,7 +43,7 @@ Combining it with a bound on the overlaps of short words, Lean
 in [Appendix B of Kalra and Prakash](https://arxiv.org/pdf/2501.10163v3#page=44). These include the highlighted 23-
 and 29-input examples. These two restrictions concern the listed
 distributions. The interval bound above also handles every other
-distribution for the stated protocol through 23 inputs.
+distribution for the stated protocol through 27 inputs.
 
 ## Checks and scope
 

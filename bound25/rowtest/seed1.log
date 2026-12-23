@@ -1,0 +1,7 @@
+recipe {'six': (), 'pair': True}
+{"plan": 85, "marks": ["p10"], "exclude": "", "cosets": 4194304, "columns_used": 128, "rows": {"M": 96, "T": 50, "V": 117, "C": 0}, "least_coefficient": "40265318400", "endpoint": ["44090523648", "40265318400"]}
+recipe {'blocks': ['d6'], 'six': (4,)}
+{"plan": 130, "marks": ["c6_4"], "exclude": "", "cosets": 1048576, "columns_used": 38, "rows": {"M": 31, "T": 13, "V": 20, "C": 0}, "least_coefficient": "37849399296", "endpoint": ["54660169728", "37849399296"]}
+{"plan": 130, "marks": ["c6_4"], "exclude": "", "cosets": 1048576, "columns_used": 38, "rows": {"M": 31, "T": 13, "V": 20, "C": 0}, "least_coefficient": "37849399296", "endpoint": ["54660169728", "37849399296"]}
+recipe {'rooted': 'e5', 'blocks': ['d4']}
+{"plan": 12, "marks": ["e5"], "exclude": "", "cosets": 4194304, "columns_used": 19, "rows": {"M": 15, "T": 5, "V": 12, "C": 1}, "least_coefficient": "23555211264", "endpoint": ["23555211264", "70464307200"]}

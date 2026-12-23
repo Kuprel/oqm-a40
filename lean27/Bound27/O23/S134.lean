@@ -1,0 +1,15 @@
+import Bound27.Marked
+import Bound27.D23.S134
+
+/-! System 134 of the 23-input bound with its assumptions (d4 e7, minimum 4). -/
+
+namespace Bound27.O23.S134
+open Bound27 Bound27.Check
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+noncomputable def entry : Entry :=
+  ⟨⟨[(.blk (.d 2)), (.blk .e7)], 4, none, []⟩, D23.S134.sys, D23.S134.certs⟩
+theorem ok : entry.ok = true := by decide +kernel
+theorem hN : entry.sys.N = 24 := rfl
+theorem chk : checkSys itab24 entry.sys entry.certs = true := D23.S134.chk
+end Bound27.O23.S134

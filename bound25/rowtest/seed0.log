@@ -1,0 +1,2 @@
+concatenated five-qubit code
+{"plan": 138, "marks": ["s1", "v25"], "exclude": "", "cosets": 64, "columns_used": 4, "rows": {"M": 4, "T": 0, "V": 1, "C": 0}, "least_coefficient": "0", "endpoint": ["412316860416", "0"]}

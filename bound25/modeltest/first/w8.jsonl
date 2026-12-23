@@ -1,0 +1,6 @@
+{"plan": 91, "marks": ["w6", "r8"], "exclude": "avoid", "root": 0, "columns": 176, "slack": "41523861603"}
+{"plan": 91, "marks": ["w6", "r8"], "exclude": "avoid", "root": 5, "columns": 176, "slack": "41523861603"}
+{"done": {"blocks": ["d4", "d4"], "six": []}, "seconds": 227.4}
+{"plan": 107, "marks": ["c44_23", "r8"], "exclude": "", "root": 0, "columns": 168, "slack": "41523861603"}
+{"plan": 107, "marks": ["c44_23", "r8"], "exclude": "", "root": 0, "columns": 168, "slack": "41523861603"}
+{"plan": 107, "marks": ["c44_23", "r8"], "exclude": "", "root": 0, "columns": 168, "slack": "41523861603"}

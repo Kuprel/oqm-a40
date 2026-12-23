@@ -1,0 +1,10 @@
+{"target": 21, "skip": "minimum weight below four", "planted": ["e5", ["d18"]]}
+{"target": 21, "skip": "minimum weight below four", "planted": ["e5", ["d18"]]}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 54.9}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 41.6}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 40.1}
+{"plan": 16, "marks": ["e5", "d20"], "cap": null, "layout": ["e5", ["d20"]], "cosets": 16, "columns_used": 5, "rows": {"M": 5, "T": 0, "V": 1, "C": 0}, "least_coefficient": "41523861603", "target": 21, "planted": ["e5", ["d18"]], "seconds": 42.8}
+{"target": 35, "skip": "minimum weight below four", "planted": ["e5", ["e5", "d12"]]}
+{"plan": 35, "marks": ["e5", "d12"], "cap": null, "layout": ["e5", ["d8", "d12"]], "cosets": 4096, "columns_used": 16, "rows": {"M": 27, "T": 5, "V": 22, "C": 0}, "least_coefficient": "33218887680", "target": 35, "planted": ["e5", ["d8", "d12"]], "seconds": 8.2}
+{"plan": 67, "marks": ["e5", "e5", "d6"], "cap": null, "layout": ["e5", ["d4", "e5", "e5", "d6"]], "cosets": 16384, "columns_used": 62, "rows": {"M": 59, "T": 20, "V": 56, "C": 0}, "least_coefficient": "31406948352", "target": 62, "planted": ["e5", ["d4", "d4", "e5", "d6"]], "seconds": 13.8}
+{"plan": 62, "marks": ["e5", "r8", "d6"], "cap": null, "layout": ["e5", ["d4", "d4", "e5", "d6"]], "cosets": 16384, "columns_used": 115, "rows": {"M": 128, "T": 41, "V": 137, "C": 0}, "least_coefficient": "30198988800", "target": 62, "planted": ["e5", ["d4", "d4", "e5", "d6"]], "seconds": 14.1}

@@ -1,0 +1,100 @@
+seed=3 codes analysed=91 time=422s
+   ('code', 18) 26
+   ('code', 20) 33
+   ('code', 22) 32
+   ('layout', ('d10', 'd4')) 3
+   ('layout', ('d10', 'd8')) 2
+   ('layout', ('d10', 'e7')) 1
+   ('layout', ('d12', 'd6')) 3
+   ('layout', ('d4', 'd4')) 30
+   ('layout', ('d4', 'd4', 'd4')) 27
+   ('layout', ('d4', 'd4', 'd4', 'd4')) 15
+   ('layout', ('d4', 'd4', 'd4', 'd6')) 2
+   ('layout', ('d4', 'd4', 'd6')) 24
+   ('layout', ('d4', 'd4', 'd6', 'd6')) 4
+   ('layout', ('d4', 'd4', 'd8')) 5
+   ('layout', ('d4', 'd6')) 18
+   ('layout', ('d4', 'd6', 'd6')) 2
+   ('layout', ('d4', 'd6', 'd8')) 3
+   ('layout', ('d4', 'd8', 'e5')) 1
+   ('layout', ('d4', 'e7')) 3
+   ('layout', ('d4',)) 45
+   ('layout', ('d6', 'd6')) 6
+   ('layout', ('d6', 'd6', 'e7')) 1
+   ('layout', ('d6', 'd8')) 9
+   ('layout', ('d6',)) 27
+   ('layout', ()) 30
+   ('meet', 'd10', 0) 75
+   ('meet', 'd10', 2) 105
+   ('meet', 'd10', 5) 32
+   ('meet', 'd12', 0) 41
+   ('meet', 'd12', 2) 72
+   ('meet', 'd4', 0) 2530
+   ('meet', 'd4', 2) 1620
+   ('meet', 'd4', 3) 404
+   ('meet', 'd6', 0) 1190
+   ('meet', 'd6', 2) 561
+   ('meet', 'd6', 3) 264
+   ('meet', 'd6', 4) 264
+   ('meet', 'd8', 0) 253
+   ('meet', 'd8', 2) 240
+   ('meet', 'd8', 4) 32
+   ('meet', 'd8', 5) 32
+   ('meet', 'e5', 0) 16
+   ('meet', 'e5', 3) 20
+   ('meet', 'e7', 0) 81
+   ('meet', 'e7', 3) 63
+   ('pair_common', 2) 16884
+   ('pair_common', 3) 9180
+   ('pair_common', 4) 7528
+   ('pair_common', 5) 1602
+   ('pattern', ()) 949
+   ('pattern', (2, 2)) 662
+   ('pattern', (2, 3)) 336
+   ('pattern', (2,)) 938
+   ('pattern', (3,)) 415
+   ('pattern', (4,)) 296
+   ('pattern', (5,)) 64
+   ('skip', 'self-dual factor on 8 sites') 2
+   ('skip', 'weight two') 14
+   ('system', ('c44_22', 'd4'), '') 30
+   ('system', ('c44_22', 'r8'), '') 24
+   ('system', ('c44_22',), '') 2
+   ('system', ('c44_23', 'd4'), '') 4
+   ('system', ('c44_23', 'r8'), '') 4
+   ('system', ('c44_23',), '') 2
+   ('system', ('c4_2', 'd4'), '') 52
+   ('system', ('c4_2', 'r12'), '') 22
+   ('system', ('c4_2', 'r8'), '') 50
+   ('system', ('c4_2',), '') 58
+   ('system', ('c4_3', 'd4'), '') 24
+   ('system', ('c4_3', 'r12'), '') 8
+   ('system', ('c4_3', 'r8'), '') 22
+   ('system', ('c4_3',), '') 2
+   ('system', ('c6_2',), '') 32
+   ('system', ('c6_3',), '') 12
+   ('system', ('c6_4',), '') 2
+   ('system', ('p10',), '') 56
+   ('system', ('s1', 'd10', 'd4'), '') 3
+   ('system', ('s1', 'd10', 'd8'), '') 2
+   ('system', ('s1', 'd10', 'e7'), '') 1
+   ('system', ('s1', 'd12', 'd6'), '') 3
+   ('system', ('s1', 'd4', 'd6'), '') 18
+   ('system', ('s1', 'd4', 'd6', 'd8'), '') 3
+   ('system', ('s1', 'd4', 'd8', 'e5'), '') 1
+   ('system', ('s1', 'd4', 'e7'), '') 3
+   ('system', ('s1', 'd4', 'u12'), '') 2
+   ('system', ('s1', 'd6', 'd8'), '') 9
+   ('system', ('s1', 'r12', 'd6'), '') 2
+   ('system', ('s1', 'r8', 'd6'), '') 24
+   ('system', ('s1', 'r8', 'd8'), '') 5
+   ('system', ('s1', 'r8', 'u12'), '') 4
+   ('system', ('s1', 'u12'), '') 6
+   ('system', ('s1', 'u12', 'e7'), '') 1
+   ('system', ('w6', 'd4'), 'avoid') 31
+   ('system', ('w6', 'd6'), '') 54
+   ('system', ('w6', 'r12'), 'avoid') 2
+   ('system', ('w6', 'r8'), 'avoid') 8
+   ('system', ('w6',), 'unpaired') 9
+   root 261
+   six_through_root 3660

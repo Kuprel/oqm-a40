@@ -1,0 +1,16 @@
+12:p:250: tried 359, used 250, t=6s
+12:s:150: tried 455, used 150, t=12s
+12:u:100: tried 107, used 100, t=15s
+14:p:250: tried 339, used 250, t=35s
+14:s:150: tried 429, used 150, t=50s
+16:p:200: tried 259, used 200, t=106s
+16:s:100: tried 251, used 100, t=137s
+18:p:60: tried 73, used 60, t=237s
+18:s:30: tried 56, used 30, t=284s
+20:p:12: tried 14, used 12, t=355s
+{'L_checked': 18260, 'applies_checked': 1302, 'applies_ok': 1302, 'case_checked': 1302, 'case_listed': 1302, 'columns': 14821, 'cosets': 10276008, 'least4_cosets': 7323, 'r8_used': 32, 'rows_checked': 140848, 'systems': 1302, ('marks', 0, False): 231, ('marks', 0, True): 420, ('marks', 1, False): 396, ('marks', 1, True): 173, ('marks', 2, False): 68, ('marks', 2, True): 10, ('marks', 3, False): 4}
+PROBLEMS: 0
+
+real	5m55.362s
+user	5m48.268s
+sys	0m4.203s

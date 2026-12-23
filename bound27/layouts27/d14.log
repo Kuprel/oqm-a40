@@ -1,0 +1,2 @@
+{"tried": ["d14"], "cap": null, "dim": 28, "ok": true, "first_failure": [], "note": [], "repairs": 0, "seconds": 0.5}
+{"plan": ["d14"], "cap": null, "covers": 27, "left": 0}
