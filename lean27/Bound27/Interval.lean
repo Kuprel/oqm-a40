@@ -1,7 +1,7 @@
 import Mathlib.Tactic
 
 /-!
-Copied from `from-mac/research/Interval.lean` (namespace changed).
+Copied from `research/Interval.lean` (namespace changed).
 
 The scalar implication in the M₃ bound. The two hypotheses on coefficients
 are supplied by the separate split-enumerator argument and integer certificates.

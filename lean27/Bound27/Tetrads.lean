@@ -4,7 +4,7 @@ import Bound27.TetradsFacts
 /-!
 # The weight-four components
 
-Section 3 of `../from-mac/research/README.md`. After removing self-dual factors on two,
+Section 3 of `research/README.md`. After removing self-dual factors on two,
 six or eight sites, every weight-four word lies in a monomially embedded block of type
 `D_{2k}`, `E₅` or `E₇` inside the code, and every weight-four word of the code meeting the
 block lies in it.
