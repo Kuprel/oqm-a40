@@ -29,7 +29,7 @@ for L in base systems entries shapes chunks designsAll trees checks plans final 
     checks) layer checks 3 Bound27/K26/*.lean Bound27/K28/*.lean ;;
     plans) layer plans 2 Bound27/PSmall.lean Bound27/P[0-9]*.lean ;;
     final) layer final 1 Bound27/Final.lean ;;
-    qubit) layer qubit 1 Bound27/Qubit/Singlet.lean ;;
+    qubit) layer qubit 1 Bound27/Qubit/FiveQubit.lean ;;
   esac
 done
 echo all built

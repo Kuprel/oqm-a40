@@ -1,1 +1,1 @@
-Bound27.Qubit.Singlet
+Bound27.Qubit.FiveQubit
