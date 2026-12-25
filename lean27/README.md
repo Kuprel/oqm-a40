@@ -1,8 +1,30 @@
-# Lean proof of the one-output $M_3$ bound for self-dual codes of length at most 28
+# Lean proof of the one-output $M_3$ bound through 27 inputs
 
-23 December 2026. This folder proves in Lean the code-theoretic part of the bound through 27 inputs ([23 inputs](../research/README.md), [25](../bound25/README.md), [27](../bound27/README.md)).
+23 December 2026; the qubit statement added on 24 December 2026. This folder proves in Lean the bound through 27 inputs ([23 inputs](../research/README.md), [25](../bound25/README.md), [27](../bound27/README.md)), from the qubit code down to the integer certificates.
 
-**Theorem** (`Bound27.bound` in [Final.lean](Bound27/Final.lean)). For every Hermitian self-dual code $D$ over $\mathbb F_4$ of length at most 28, every site `root` and either sign, `0 ≤ target D root (±1) t` whenever $7t^2\le1$.
+**Theorem** (`Bound27.Qubit.m3_bound` in [Qubit/Bound.lean](Bound27/Qubit/Bound.lean)). Take an $[[n,1]]$ stabilizer code with $n\le27$ whose signed stabilizer group is invariant under the simultaneous cycle $X\to Y\to Z\to X$. Put $\rho_t=\tfrac12(I+t(X+Y+Z))$ with $7t^2\le1$ on every input, postselect on the codespace and decode by a Clifford unitary to one output qubit. Then the postselection succeeds with positive probability, and each Bloch coordinate $\operatorname{tr}(\sigma\rho_{\mathrm{out}})$ of the output, $\sigma=X,Y,Z$, is real and at most $|t|$ in absolute value.
+
+```lean
+theorem m3_bound {n : ℕ} (hn : n ≤ 27) (G : Stabilizer n)
+    (hk : Module.finrank ℂ (codespace G) = 2) (hcyc : CycleInvariant G)
+    (U : Op n) (hU : IsClifford U) (out : Fin n) (hdec : Decodes G U out)
+    {t : ℝ} (ht : 7 * t ^ 2 ≤ 1) :
+    (∃ p : ℝ, 0 < p ∧ successProb G t = p) ∧
+    ∀ a : Fin 3, ∃ r : ℝ, trace (pauli a.succ * output G U out t) = r ∧ |r| ≤ |t|
+```
+
+Every notion in the statement is defined with complex matrices only, in [Qubit/Defs.lean](Bound27/Qubit/Defs.lean) (130 lines, meant to be read against the problem):
+
+- an operator on $n$ qubits is a complex matrix indexed by bit strings `Fin n → Fin 2`; `pauli = ![1, σX, σY, σZ]` with the usual matrices; a Pauli string is a tensor product of these;
+- `Stabilizer n`: a finite set of signed Pauli strings $\pm P$ that contains $1$, is closed under products and does not contain $-1$ (this is the usual definition: such a set is an abelian group, and a stabilizer group never contains $\pm iP$); the codespace is the space of vectors fixed by every element, and the code projector is $\Pi=|S|^{-1}\sum_{g\in S}g$; `hk` says the code is $[[n,1]]$, that is, the codespace has dimension two;
+- `CycleInvariant`: if $\pm P(s)$ is in the group, so is $\pm P(\mathrm{cycle}\circ s)$, where `cycle` sends $I,X,Y,Z$ to $I,Y,Z,X$;
+- `IsClifford U`: $U^\dagger U=1$, and $UPU^\dagger$ is a Pauli string up to sign for every Pauli string $P$;
+- `Decodes G U out`: $U\Pi U^\dagger$ is the projector onto the states whose qubits other than `out` are all $|0\rangle$ (any other fixed basis state of those qubits, or another output qubit, differs by a Clifford);
+- `successProb G t` is $\operatorname{tr}(\Pi\rho_t^{\otimes n})$, the postselected state is $\Pi\rho_t^{\otimes n}\Pi$ divided by it, and `output G U out t` is the partial trace over all qubits but `out` of $U\rho_{\mathrm{post}}U^\dagger$.
+
+`m3_bound` depends only on `propext`, `Classical.choice` and `Quot.sound` ([Audit.lean](Audit.lean)). [Qubit/Example.lean](Bound27/Qubit/Example.lean) (`trivial_example`) shows that the hypotheses can all be met: the trivial one-qubit code, decoded by the identity, has output Bloch coordinates exactly $t$, so the bound is also attained.
+
+**The code part** (`Bound27.bound` in [Final.lean](Bound27/Final.lean)). For every Hermitian self-dual code $D$ over $\mathbb F_4$ of length at most 28, every site `root` and either sign, `0 ≤ target D root (±1) t` whenever $7t^2\le1$.
 
 ```lean
 theorem bound {ι : Type} [Fintype ι] [DecidableEq ι] (D : Code ι) [Fintype D]
@@ -12,11 +34,21 @@ theorem bound {ι : Type} [Fintype ι] [DecidableEq ι] (D : Code ι) [Fintype D
 
 Here `target D root s t` is the sum over the words $x\in D$ of $3(-t^2)^{\mathrm{wt}(x)/2}$ if $x$ vanishes at the root and $s(-t^2)^{\mathrm{wt}(x)/2-1}$ otherwise ([Factor.lean](Bound27/Factor.lean)). This is $3A(t)+sB(t)$ in the notation of Section 1 of the [23-input write-up](../research/README.md#1-the-output-coordinate), so the theorem says $|B(t)|\le3A(t)$. `SelfDual` ([Basic.lean](Bound27/Basic.lean)) means Hermitian self-orthogonal with twice the dimension equal to the length. `Code`, the field `Letter` (as `QuadraticAlgebra (ZMod 2) 1 1`), the Hermitian form and the weight come from [quaternary/math](quaternary/math/HermitianDimension.lean).
 
-`Bound27.bound` depends only on `propext`, `Classical.choice` and `Quot.sound` ([Audit.lean](Audit.lean)). No module uses `sorry`, `native_decide`, `axiom`, `implemented_by` or `extern`. The certificates, designs and case trees are Lean data, checked by `decide +kernel`.
+`Bound27.bound` also depends only on the three standard axioms. No module uses `sorry`, `native_decide`, `axiom`, `implemented_by` or `extern`. The certificates, designs and case trees are Lean data, checked by `decide +kernel`.
 
-**What it covers.** Everything from a self-dual code to $|B(t)|\le3A(t)$: the reduction by direct factors (induction on length), the weight-four components, the coset decomposition, both families of linear rows, the soundness of the certificate checker, every layout, the case trees at 26 and 28 sites, and the step from nonnegative Bernstein coefficients to the interval. It covers every length up to 28, so the bounds at 23 and 25 inputs as well.
+**From the qubit code to the self-dual code** ([Qubit/](Bound27/Qubit), about 1,500 lines). This is Section 1 of the [23-input write-up](../research/README.md#1-the-output-coordinate), following Kalra and Prakash. Label $I,X,Y,Z$ by $0,1,\omega,\omega^2\in\mathbb F_4$.
 
-**What it does not cover.** The reduction from the qubit statement to self-dual codes: an $M_3$ code on $n$ inputs, postselected on its codespace and decoded by a Clifford, gives a self-dual code of length $n+1$ with the output as root, and the output Bloch coordinate is $|tB(t)/(3A(t))|$. That is Section 1 of the [23-input write-up](../research/README.md#1-the-output-coordinate), a written proof. No human has reviewed the Lean statements.
+- `Stab`: the labels of the group form an $\mathbb F_4$-linear code $C$ (the product rule gives sums, the cycle gives multiplication by $\omega$); the element with label $x$ is $i^{\mathrm{wt}(x)}P(x)$, which is where the cycle fixes the signs; $C$ is Hermitian self-orthogonal because the elements commute; and $|S|=|C|$.
+- `Dim`: $\Pi$ is idempotent and projects onto the codespace, and $\operatorname{tr}\Pi=2^n/|S|$, so a codespace of dimension two means $2^n=2|S|$; hence $n=2m+1$ with $m=\dim C$ (`Logical.length_eq`).
+- `Logical`: for the decoder, $L=U^\dagger\sigma_{\mathrm{out}}U$ is $\pm P(y)$ and commutes with $\Pi$; $y$ is orthogonal to $C$ (otherwise $\Pi L\Pi=-\Pi L\Pi$ would force $\Pi=0$), $y\notin C$ (otherwise $\sigma_{\mathrm{out}}$ would act as a scalar on the decoded codespace, which a trace rules out), so $y$ has norm one.
+- `Extend`: $D=\{(a,ay+c):a\in\mathbb F_4,\ c\in C\}$ on $n+1$ sites, with the new site as root, is self-dual, and $3A+sB=3(A(t)+sB_1(t))$ with $B_1(t)=\sum_{c\in C}(-t^2)^{\lfloor\mathrm{wt}(y+c)/2\rfloor}$.
+- `Trace`, `Reduced`: $\operatorname{tr}(\Pi\rho_t^{\otimes n})=A(t)/|S|$ and $\operatorname{tr}(L\Pi\rho_t^{\otimes n})=\pm tB_1(t)/|S|$ (the phase of $P(y)P(c)$ is fixed by orthogonality), and the partial trace gives $\operatorname{tr}(\sigma\rho_{\mathrm{out}})=\pm tB_1(t)/A(t)$.
+- `Positive`: $A(t)>0$ for $3t^2<1$, a strict form of the positivity already used in the code part.
+- `Bound`: `Bound27.bound` applied to $D$ gives $|B_1(t)|\le A(t)$, which is the theorem.
+
+**What is still outside Lean.** Nothing in the proof of `m3_bound`. What remains is the reading of its definitions against the problem, above, and the claims of the write-ups that go beyond this statement: that iterated rounds from $\epsilon_5$ cannot distill, and that the five-qubit code (and its concatenation at 25 inputs) attains equality at the threshold. No human has reviewed the Lean statements.
+
+**What the code part covers.** Everything from a self-dual code to $|B(t)|\le3A(t)$: the reduction by direct factors (induction on length), the weight-four components, the coset decomposition, both families of linear rows, the soundness of the certificate checker, every layout, the case trees at 26 and 28 sites, and the step from nonnegative Bernstein coefficients to the interval. It covers every length up to 28, so the bounds at 23 and 25 inputs as well.
 
 ## Checking
 
@@ -29,7 +61,7 @@ gen/build_all.sh
 lake env lean Audit.lean
 ```
 
-[gen/build_all.sh](gen/build_all.sh) builds the 1,799 modules layer by layer, a few at a time, because Lake starts every ready module at once. Its layers list 1,712 of them; the other 87 come in as their dependencies. On the machine used here (128 cores) it takes several hours; the largest system modules need about 34 GB of memory each, and the systems layer runs six at a time (change the numbers in the script to fit). The logs of the run here, on 23 December 2026, are in `data/build_<layer>.log`: none failed. A plain `lake build` builds only `Bound27.Basic`.
+[gen/build_all.sh](gen/build_all.sh) builds the 1,811 modules layer by layer, a few at a time, because Lake starts every ready module at once. Its layers list 1,713 of them; the other 98 come in as their dependencies. On the machine used here (128 cores) the build takes several hours; the largest system modules need about 34 GB of memory each, and the systems layer runs six at a time (change the numbers in the script to fit). The logs of the run here, on 23 December 2026, are in `data/build_<layer>.log`: none failed. The last layer, `qubit`, added on 24 December, builds the twelve modules of `Bound27/Qubit` in about a minute once `Final` is built. A plain `lake build` builds only `Bound27.Basic`.
 
 `quaternary/` holds unchanged copies of the quaternary-code library that `Bound27` imports (namespace `Theory.HermitianCode`). It keeps the package name `A40` under which it was built and checked. Lake confirmed that the files published here reproduce, module for module, the build that passed.
 
@@ -43,7 +75,8 @@ lake env lean Audit.lean
 | `Factor*`, `Interval`, `Main` | Reduction by direct factors, the interval step, and the induction on length (`Main.main_of`). |
 | `Tetrads*`, `Layout*`, `Small`, `Marked` | Weight-four components, layouts and direct coverage, every block marked, the lone $D_4$, small lengths and the tetrad-free case. |
 | `SixWords`, `SixAux1`–`3`, `Tree`, `TreeAux1`–`8` | Where a weight-six word can meet a block and its normal forms; the case trees and their soundness. |
-| `Assembly`, `Split`, `AllOf`, `Final` | One plan per length, and the final theorem. |
+| `Assembly`, `Split`, `AllOf`, `Final` | One plan per length, and the final theorem for self-dual codes. |
+| `Qubit/*` | The qubit statement (`Defs`), Pauli strings over $\mathbb F_4$, the reduction to a self-dual code, the traces, and `m3_bound` (`Bound`); the example (`Example`). |
 | `D23`, `D25`, `D27`, `Data` | The systems with their certificates, one module each. |
 | `O23`, `O25`, `O27` | The same systems with the assumptions each is used under. |
 | `DDes` | The designs of the tree nodes and their coset profiles, in chunks. |

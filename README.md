@@ -30,9 +30,12 @@ Clifford search below has a different scope.
 axioms, that every Hermitian self-dual code over $\mathbb F_4$ of length at
 most 28 satisfies $|B(t)|\le 3A(t)$ for $7t^2\le1$, with any site as root. This
 covers all three sizes: the component classification, the linear systems,
-their certificates and the case trees are all inside the Lean proof. The
-reduction from the qubit statement to self-dual codes (Section 1 of the
-[23-input write-up](research/README.md)) is a written proof.
+their certificates and the case trees are all inside the Lean proof. Since
+24 December the reduction from the qubit statement to self-dual codes (Section 1
+of the [23-input write-up](research/README.md)) is in Lean too:
+`Bound27.Qubit.m3_bound` states the bound for $[[n,1]]$ qubit codes with
+$n\le27$, postselection and Clifford decoding, with every notion defined by
+complex matrices, and derives it from the self-dual statement.
 
 ## Two restrictions on linear codes
 

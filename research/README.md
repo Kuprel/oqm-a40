@@ -1,6 +1,6 @@
 # A bound for one-output $M_3$ distillation through 23 inputs
 
-**Update, 23 December 2026.** The same bound holds through 27 inputs ([25 inputs](../bound25/README.md), [27 inputs](../bound27/README.md)). Everything from Section 2 on, for self-dual codes and including the integer certificates, is now proved in Lean in [lean27](../lean27/README.md), for every length up to 28. Section 1, the reduction from the qubit statement to self-dual codes, remains a written proof.
+**Update, 23 December 2026.** The same bound holds through 27 inputs ([25 inputs](../bound25/README.md), [27 inputs](../bound27/README.md)). Everything from Section 2 on, for self-dual codes and including the integer certificates, is now proved in Lean in [lean27](../lean27/README.md), for every length up to 28. Section 1, the reduction from the qubit statement to self-dual codes, is in Lean too since 24 December: `Bound27.Qubit.m3_bound` proves the theorem below, for every $n\le27$, from the definitions of stabilizer codes, postselection and Clifford decoding.
 
 **Proposed computer-assisted theorem.** Take any $[[n,1]]$ qubit stabilizer code with $n\le 23$ whose signed stabilizer group is invariant under simultaneous cyclic permutation $X\to Y\to Z\to X$. Postselect on its codespace and decode by a Clifford. On identical independent inputs
 

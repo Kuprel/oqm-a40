@@ -17,9 +17,9 @@ For every Hermitian self-dual code `D` over `𝔽₄` of length at most 28 and e
 enumerators of the words vanishing, resp. not vanishing, at the root (`target`).
 
 A one-output `M₃` code on `n` inputs is such a code of length `n + 1` with its output
-as the root, and `|B(t)| ≤ 3A(t)` says that the output Bloch coordinate is at most `|t|`
-(the reduction is written in `research/README.md`; it is not part of this
-formalization).
+as the root, and `|B(t)| ≤ 3A(t)` says that the output Bloch coordinate is at most `|t|`.
+That reduction is proved in `Bound27/Qubit`: `Bound27.Qubit.m3_bound` states the bound for
+qubit codes and derives it from `bound` below.
 -/
 
 namespace Bound27

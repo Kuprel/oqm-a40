@@ -16,7 +16,7 @@ With the earlier results this gives the same statement for every odd $n\le27$. T
 | Where a weight-six word can meet a block, and the normal forms used there | [test_designs.py](test_designs.py). Passed. Brute force over all symmetries for $D_4$, $E_5$ and $D_6$; for $E_7$, $D_8$ and $D_{10}$ the orbit of the normal form under a few symmetries, each checked, equals the whole set. |
 | Coset profiles of the marked subcodes | Computed by enumeration inside the replay. The replay reads no cache. |
 | From nonnegative coefficients to the bound on the output | [Lean](../research/Interval.lean), unchanged. |
-| Reduction from the qubit statement to self-dual codes | Written proof in the 23-input write-up. Not in Lean. Reviewed by AI for the 25-input work ([Review](../bound25/README.md#review)). |
+| Reduction from the qubit statement to self-dual codes | Written proof in the 23-input write-up, and in Lean since 24 December (`Bound27.Qubit.m3_bound`, [lean27](../lean27/README.md)). |
 | Classification of weight-four components, the split transforms | Written proofs in the 23-input write-up, and in Lean as part of `Bound27.bound`. |
 | The case split at 27 inputs, below | Written proof in this file, and in Lean (`Tree.lean`, `SixWords.lean`). The written proof is **not reviewed by anyone**. |
 | The case split against real codes | [tree_test.py](tree_test.py) on codes of length 28. Evidence only. See [what ran](#tests-on-real-codes). |
