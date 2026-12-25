@@ -1,8 +1,8 @@
 import Bound27.Final
-import Bound27.Qubit.Example
+import Bound27.Qubit.Singlet
 
 /-! Run with `lake env lean Audit.lean` after building `Bound27.Final` and
-`Bound27.Qubit.Example` (see README). -/
+`Bound27.Qubit.Singlet` (see README). -/
 
 -- The code part: every Hermitian self-dual code over 𝔽₄ of length ≤ 28.
 #check @Bound27.bound
@@ -15,3 +15,8 @@ import Bound27.Qubit.Example
 -- Its hypotheses can be met, and the bound is attained (the trivial one-qubit code).
 #check @Bound27.Qubit.trivial_example
 #print axioms Bound27.Qubit.trivial_example
+
+-- A three-qubit example: the singlet code with an entangling Clifford decoder meets every
+-- hypothesis, and its output Bloch coordinates are exactly t.
+#check @Bound27.Qubit.singlet_example
+#print axioms Bound27.Qubit.singlet_example

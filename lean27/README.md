@@ -22,7 +22,7 @@ Every notion in the statement is defined with complex matrices only, in [Qubit/D
 - `Decodes G U out`: $U\Pi U^\dagger$ is the projector onto the states whose qubits other than `out` are all $|0\rangle$ (any other fixed basis state of those qubits, or another output qubit, differs by a Clifford);
 - `successProb G t` is $\operatorname{tr}(\Pi\rho_t^{\otimes n})$, the postselected state is $\Pi\rho_t^{\otimes n}\Pi$ divided by it, and `output G U out t` is the partial trace over all qubits but `out` of $U\rho_{\mathrm{post}}U^\dagger$.
 
-`m3_bound` depends only on `propext`, `Classical.choice` and `Quot.sound` ([Audit.lean](Audit.lean)). [Qubit/Example.lean](Bound27/Qubit/Example.lean) (`trivial_example`) shows that the hypotheses can all be met: the trivial one-qubit code, decoded by the identity, has output Bloch coordinates exactly $t$, so the bound is also attained.
+`m3_bound` depends only on `propext`, `Classical.choice` and `Quot.sound` ([Audit.lean](Audit.lean)). [Qubit/Example.lean](Bound27/Qubit/Example.lean) (`trivial_example`) shows that the hypotheses can all be met: the trivial one-qubit code, decoded by the identity, has output Bloch coordinates exactly $t$, so the bound is also attained. [Qubit/Singlet.lean](Bound27/Qubit/Singlet.lean) (`singlet_example`) does the same for $n=3$ with a real decoder: the singlet on qubits 0 and 1 with qubit 2 free (stabilizer group $\{I,-XXI,-YYI,-ZZI\}$), decoded by the entangling Clifford $U=(X\otimes X\otimes I)(H\otimes I\otimes I)\,\mathrm{CNOT}_{01}$. It proves every hypothesis of `m3_bound`, that $U$ maps $XII$ to $-ZXI$ (no product of one-qubit gates does that), and that the output Bloch coordinates are exactly $t$.
 
 **The code part** (`Bound27.bound` in [Final.lean](Bound27/Final.lean)). For every Hermitian self-dual code $D$ over $\mathbb F_4$ of length at most 28, every site `root` and either sign, `0 ≤ target D root (±1) t` whenever $7t^2\le1$.
 
@@ -61,7 +61,7 @@ gen/build_all.sh
 lake env lean Audit.lean
 ```
 
-[gen/build_all.sh](gen/build_all.sh) builds the 1,811 modules layer by layer, a few at a time, because Lake starts every ready module at once. Its layers list 1,713 of them; the other 98 come in as their dependencies. On the machine used here (128 cores) the build takes several hours; the largest system modules need about 34 GB of memory each, and the systems layer runs six at a time (change the numbers in the script to fit). The logs of the run here, on 23 December 2026, are in `data/build_<layer>.log`: none failed. The last layer, `qubit`, added on 24 December, builds the twelve modules of `Bound27/Qubit` in about a minute once `Final` is built. A plain `lake build` builds only `Bound27.Basic`.
+[gen/build_all.sh](gen/build_all.sh) builds the 1,812 modules layer by layer, a few at a time, because Lake starts every ready module at once. Its layers list 1,713 of them; the other 99 come in as their dependencies. On the machine used here (128 cores) the build takes several hours; the largest system modules need about 34 GB of memory each, and the systems layer runs six at a time (change the numbers in the script to fit). The logs of the run here, on 23 December 2026, are in `data/build_<layer>.log`: none failed. The last layer, `qubit`, added on 24 December, builds the thirteen modules of `Bound27/Qubit` in about two minutes once `Final` is built. A plain `lake build` builds only `Bound27.Basic`.
 
 `quaternary/` holds unchanged copies of the quaternary-code library that `Bound27` imports (namespace `Theory.HermitianCode`). It keeps the package name `A40` under which it was built and checked. Lake confirmed that the files published here reproduce, module for module, the build that passed.
 
@@ -76,7 +76,7 @@ lake env lean Audit.lean
 | `Tetrads*`, `Layout*`, `Small`, `Marked` | Weight-four components, layouts and direct coverage, every block marked, the lone $D_4$, small lengths and the tetrad-free case. |
 | `SixWords`, `SixAux1`–`3`, `Tree`, `TreeAux1`–`8` | Where a weight-six word can meet a block and its normal forms; the case trees and their soundness. |
 | `Assembly`, `Split`, `AllOf`, `Final` | One plan per length, and the final theorem for self-dual codes. |
-| `Qubit/*` | The qubit statement (`Defs`), Pauli strings over $\mathbb F_4$, the reduction to a self-dual code, the traces, and `m3_bound` (`Bound`); the example (`Example`). |
+| `Qubit/*` | The qubit statement (`Defs`), Pauli strings over $\mathbb F_4$, the reduction to a self-dual code, the traces, and `m3_bound` (`Bound`); the examples (`Example` for one qubit, `Singlet` for three). |
 | `D23`, `D25`, `D27`, `Data` | The systems with their certificates, one module each. |
 | `O23`, `O25`, `O27` | The same systems with the assumptions each is used under. |
 | `DDes` | The designs of the tree nodes and their coset profiles, in chunks. |
